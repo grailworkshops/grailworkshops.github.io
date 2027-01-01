@@ -1,0 +1,22 @@
+---
+# Jekyll renders pages in filename order. The zz- prefix keeps this last, so page.content is final HTML.
+layout: null
+permalink: /search.json
+---
+{% assign current = site.html_pages | where: "layout", "default" %}
+{% assign archive = site.html_pages | where: "layout", "archive-2026" %}
+{% assign entries = current | concat: archive %}
+[
+  {% assign first = true %}
+  {% for page in entries %}
+    {% if page.title and page.noindex != true %}
+      {% unless first %},{% endunless %}
+      {% assign first = false %}
+      {
+        "title": {% if page.layout == "default" and page.url != "/" %}{{ page.title | append: " | GRAIL-V 2027" | jsonify }}{% else %}{{ page.title | jsonify }}{% endif %},
+        "url": {{ page.url | relative_url | jsonify }},
+        "content": {{ page.content | replace: "<", " <" | strip_html | replace: "&amp;", "&" | normalize_whitespace | jsonify }}
+      }
+    {% endif %}
+  {% endfor %}
+]

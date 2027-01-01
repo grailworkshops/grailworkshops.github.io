@@ -38,7 +38,7 @@ const loadSearchIndex = async () => {
   }
 
   if (!searchIndexPromise) {
-    searchIndexPromise = fetch(getSearchIndexUrl(), { cache: 'force-cache' })
+    searchIndexPromise = fetch(getSearchIndexUrl(), { cache: 'no-cache' })
       .then((res) => {
         if (!res.ok) {
           throw new Error(`Search index request failed (${res.status})`);
@@ -389,3 +389,31 @@ const updateCountdowns = () => {
 updateCountdowns();
 // Refresh every 60 seconds
 setInterval(updateCountdowns, 60000);
+
+/* ===== 2027 deadline: days left ===== */
+
+document.querySelectorAll('[data-deadline]').forEach((el) => {
+  const days = Math.ceil((new Date(el.dataset.deadline) - new Date()) / 86400000);
+  if (Number.isNaN(days)) {
+    return;
+  }
+  el.textContent = days > 0 ? `${days} ${days === 1 ? 'day' : 'days'} left` : 'Closed';
+});
+
+/* ===== Year menu: close on outside click or Escape ===== */
+
+const yearMenu = document.querySelector('.years');
+
+if (yearMenu) {
+  document.addEventListener('click', (event) => {
+    if (!yearMenu.contains(event.target)) {
+      yearMenu.open = false;
+    }
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && yearMenu.open) {
+      yearMenu.open = false;
+      yearMenu.querySelector('summary').focus();
+    }
+  });
+}

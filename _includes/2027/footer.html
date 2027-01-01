@@ -1,0 +1,22 @@
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <strong>{{ site.data.site.name }} {{ site.data.site.year }}</strong>
+      <p>Contact: <a href="mailto:{{ site.data.site.contact_email }}">{{ site.data.site.contact_email }}</a></p>
+    </div>
+    <div>
+      <strong>Sponsor</strong>
+      {% for s in site.data.sponsors %}
+        <a class="sponsor" href="{{ s.href }}"><img src="{{ s.logo | relative_url }}" alt="{{ s.name }}" width="150" height="20" /></a>
+      {% endfor %}
+    </div>
+    <div>
+      <strong>Resources</strong>
+      <p>
+        <a href="{{ '/cfp/' | relative_url }}">Call for Papers</a>
+        <a href="{{ '/faq/' | relative_url }}">FAQ</a>
+        <a href="{{ site.data.site.conference_url }}">CVPR 2027</a>
+      </p>
+    </div>
+  </div>
+</footer>

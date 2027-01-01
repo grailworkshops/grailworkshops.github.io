@@ -1,0 +1,42 @@
+<section id="organizers" class="section" data-animate>
+  <div class="section-title">
+    <!-- <p class="eyebrow">Organizers</p> -->
+    <h2>Workshop Organizers</h2>
+  </div>
+  <div class="grid organizers">
+    {% for organizer in site.data.y2026.organizers %}
+      {% assign profile_url = organizer.profile %}
+      {% if profile_url == nil or profile_url == "" %}
+        {% if organizer.links %}
+          {% if organizer.links.home and organizer.links.home != "" %}
+            {% assign profile_url = organizer.links.home %}
+          {% elsif organizer.links.scholar and organizer.links.scholar != "" %}
+            {% assign profile_url = organizer.links.scholar %}
+          {% elsif organizer.links.linkedin and organizer.links.linkedin != "" %}
+            {% assign profile_url = organizer.links.linkedin %}
+          {% endif %}
+        {% endif %}
+      {% endif %}
+      <article{% if profile_url and profile_url != "" %} class="profile-card" data-profile="{{ profile_url }}"{% endif %}>
+        {% if organizer.photo and organizer.photo != "" %}
+          <img class="avatar-photo" src="{{ organizer.photo | relative_url }}" alt="{{ organizer.name }}" />
+        {% else %}
+          {% assign name_parts = organizer.name | split: " " %}
+          {% assign first_initial = name_parts[0] | slice: 0, 1 %}
+          {% assign last_initial = name_parts | last | slice: 0, 1 %}
+          <div class="avatar">{{ first_initial }}{{ last_initial }}</div>
+        {% endif %}
+        {% if profile_url and profile_url != "" %}
+          <h3><a class="profile-link" href="{{ profile_url }}" target="_blank" rel="noopener">{{ organizer.name }}</a></h3>
+        {% else %}
+          <h3>{{ organizer.name }}</h3>
+        {% endif %}
+        <p>{{ organizer.org }}</p>
+        {% if organizer.bio and organizer.bio != "" %}
+          <span>{{ organizer.bio }}</span>
+        {% endif %}
+        {% include profile-icons.html links=organizer.links %}
+      </article>
+    {% endfor %}
+  </div>
+</section>

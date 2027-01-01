@@ -1,0 +1,16 @@
+---
+layout: default
+title: "Organizers"
+seo_title: "Organizing Committee | GRAIL-V 2027 Workshop at CVPR"
+description: "Meet the GRAIL-V 2027 organizers and program committee, with organizers from Oracle AI, UW-Madison, AIM Intelligence, UCF, Arizona State, Stony Brook, and UC Davis."
+permalink: /organizers/
+---
+<section class="wrap block"><h2>Organizing committee</h2>{% include 2027/people.html people=site.data.organizers %}</section>
+<section class="wrap block">
+  <h2>Program committee</h2>
+  <ul class="committee">
+    {% for m in site.data.committee %}
+      <li>{% if m.href %}<a href="{{ m.href }}">{{ m.name }}</a>{% else %}<strong>{{ m.name }}</strong>{% endif %} {{ m.org }}</li>
+    {% endfor %}
+  </ul>
+</section>

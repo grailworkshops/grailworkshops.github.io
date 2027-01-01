@@ -1,0 +1,91 @@
+<section class="hero" data-animate>
+  <div class="hero-content">
+    <p class="eyebrow">{{ site.data.y2026.site.hero.eyebrow }}</p>
+    <h1>
+      {{ site.data.y2026.site.hero.title }}
+      <span>{{ site.data.y2026.site.hero.highlight }}</span>
+    </h1>
+    <p class="lead">{{ site.data.y2026.site.hero.lead }}</p>
+    <div class="hero-actions">
+      {% for cta in site.data.y2026.site.hero.ctas %}
+        {% assign href = cta.href | default: "" %}
+        {% assign href_first = href | slice: 0, 1 %}
+        {% if href contains "http://" or href contains "https://" or href contains "mailto:" %}
+          <a class="btn {{ cta.style }}" href="{{ href }}" target="_blank" rel="noopener">{{ cta.label }}</a>
+        {% elsif href_first == "#" %}
+          <a class="btn {{ cta.style }}" href="{{ href }}">{{ cta.label }}</a>
+        {% else %}
+          <a class="btn {{ cta.style }}" href="{{ href | relative_url }}">{{ cta.label }}</a>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="hero-metrics" data-stagger>
+      {% for metric in site.data.y2026.site.hero.metrics %}
+        {% if metric.href %}
+          {% assign href = metric.href | default: "" %}
+          {% assign href_first = href | slice: 0, 1 %}
+          {% if href contains "http://" or href contains "https://" %}
+            <a class="metric-card" href="{{ href }}" target="_blank" rel="noopener">
+          {% elsif href_first == "#" %}
+            <a class="metric-card" href="{{ href }}">
+          {% else %}
+            <a class="metric-card" href="{{ href | relative_url }}">
+          {% endif %}
+            <strong>{{ metric.value }}</strong>
+            <span>{{ metric.label }}</span>
+          </a>
+        {% else %}
+          <div class="metric-card">
+            <strong>{{ metric.value }}</strong>
+            <span>{{ metric.label }}</span>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="countdown" data-stagger>
+      {% for item in site.data.y2026.site.hero.countdowns %}
+        <div>
+          <span class="label">{{ item.label }}</span>
+          <strong data-countdown="{{ item.key }}">
+            <span class="countdown-copy">
+              {% if item.old_text %}
+                <del class="date-strike">{{ item.old_text }}</del>
+              {% endif %}
+              <span>{{ item.text }}</span>
+            </span>
+            <span class="countdown-live" data-countdown-live="{{ item.key }}"></span>
+          </strong>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="signal-card">
+      <h3>{{ site.data.y2026.site.loop.title }}</h3>
+      <p>{{ site.data.y2026.site.loop.description }}</p>
+      <div class="signal-grid">
+        {% for step in site.data.y2026.site.loop.steps %}
+          <button class="flip-card" type="button" aria-label="{{ step.name }}: {{ step.detail }}">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <strong>{{ step.name | upcase }}</strong>
+              </div>
+              <div class="flip-card-back">
+                <strong>{{ step.detail }}</strong>
+              </div>
+            </div>
+          </button>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="orbit">
+      <div class="orbit-ring"></div>
+      <div class="orbit-ring"></div>
+      <div class="orbit-ring"></div>
+      <div class="orbit-core">
+        <span>{{ site.data.y2026.site.brand.name }}</span>
+        <small>{{ site.data.y2026.site.brand.subtitle }}</small>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,316 @@
+- name: "Karan Dua"
+  affiliation: ""
+  focus: "Multimodal data pipelines, synthetic generation, and evaluation for generative AI."
+  bio: "Builds large-scale multimodal data pipelines, synthetic generation workflows, and evaluation benchmarks for generative AI systems."
+  photo: "/assets/people/karan_dua.jpeg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/karandua93/"
+    scholar: "https://scholar.google.com/citations?user=vy1UejMAAAAJ&hl=en&oi=ao"
+- name: "Srikant Panda"
+  affiliation: "Optum"
+  focus: "Agentic AI, Responsible AI"
+  links:
+    linkedin: "https://www.linkedin.com/in/srikant-panda-a3084716/"
+    scholar: "https://scholar.google.com/citations?user=qkstZoEAAAAJ&hl=en&oi=ao"
+- name: "Hitesh Patel"
+  affiliation: "Oracle"
+  focus: "Multimodal Responsible AI & IR"
+  links:
+    linkedin: "https://www.linkedin.com/in/hitesh-patel-63ba9210a/"
+    scholar: "https://scholar.google.com/citations?hl=en&user=R3X_R9UAAAAJ"
+- name: "Hansa Meghwani"
+  affiliation: ""
+  bio: "Holds an MSc from LJMU, UK. Specializes in the architecture of enterprise-grade RAG and agentic workflows with a focus on attribution. Expertise spans the rigorous evaluation of multilingual LLMs and VLMs."
+  # "Holds Master's from LJMU, UK. Specializes in enterprise RAG and agentic applications with attribution, with expertise in evaluating LLMs, multilingual LLMs, and VLMs."
+  photo: "/assets/people/hansa.jpg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/hansa-meghwani-b5397414b/"
+    scholar: "https://scholar.google.com/citations?user=hkYqvJ8AAAAJ&hl=en"
+- name: "Olena Burda-Lassen"
+  affiliation: "Sonepar / Taras Shevchenko Univ. of Kyiv"
+  focus: "Multimodal & Responsible AI"
+  links:
+    linkedin: "https://www.linkedin.com/in/olena-burda-lassen-ph-d-7b99122/"
+    scholar: "https://scholar.google.com/citations?user=5OtxMQ4AAAAJ"
+- name: "Meizhu Liu"
+  affiliation: ""
+  focus: "Multimodal retrieval and image-editing GenAI tools."
+  bio: "Holds a PhD from the University of Florida. Specializes in the development of multimodal retrieval architectures and generative tools for image editing. Over 70+ publications in top-tier conferences."
+  # "Holds PhD from University of Florida. Builds multimodal retrieval and image-editing GenAI tools, with over 70+ publications in top conferences."
+  photo: "/assets/people/Meizhu_profile.jpeg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/meizhu-liu-b4324410/"
+    scholar: "https://scholar.google.com/citations?user=8MUrFiAAAAAJ&hl=en&oi=ao"
+- name: "Ziyan Jiang"
+  affiliation: "UC Santa Barbara"
+  focus: "Multimodal IR"
+  links:
+    home: "https://xmhzz2018.github.io"
+    scholar: "https://scholar.google.com/citations?hl=en&user=wDJjd2IAAAAJ"
+- name: "Brian Lin"
+  affiliation: "Instacart / UC Berkeley"
+  focus: "Applied NLP and IR"
+  links:
+    linkedin: "https://www.linkedin.com/in/linbrian0820/"
+    scholar: "https://scholar.google.com/citations?user=za1_n84AAAAJ&hl=en"
+- name: "Gauri Kholkar"
+  affiliation: "Pure Storage / BITS"
+  focus: "Applied NLP & IR"
+  links:
+    linkedin: "https://www.linkedin.com/in/gaurikholkar/"
+    scholar: "https://scholar.google.com/citations?user=6mdWwPAP3I8C&hl=en"
+- name: "Marcela Medicina Ferreira"
+  affiliation: "Univ. Estadual de Campinas"
+  focus: "AI in Medicine"
+  links:
+    linkedin: "https://www.linkedin.com/in/marcelamedicinaf/"
+- name: "Michael Avendi"
+  affiliation: ""
+  focus: "Generative AI, vision-language and action models, video understanding."
+  bio: "Holds a PhD from UC Irvine. Focuses on generative AI, vision-language-action models, and robotics learning to bridge perception and physical autonomy."
+  # "Holds PhD from UC Irvine; works on generative AI, vision-language/action models, computer vision, and robotics learning."
+  photo: "/assets/people/ma.png"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/mravendi/"
+- name: "Matthew Rowe"
+  affiliation: ""
+  focus: "Entity-centric NLP, knowledge graphs, and information retrieval."
+  bio: "Researches multimodal and hybrid search with a focus on enterprise-scale RAG. Specializes in architecting retrieval systems for high-throughput production deployments."
+  # "Researches on Multimodal and Hybrid search with specialization in Multimodal RAG at scale for enterprise scale deployments."
+  photo: "/assets/people/mrowe_younger_2018.jpg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/matthew-rowe-518aa13/"
+- name: "Yassi Abbasi"
+  affiliation: ""
+  focus: "Holds a PhD from USC. Specializes in multimodal AI with an emphasis on image-text representation learning, generative modeling, and the design of robust evaluation metrics."
+  # "Holds PhD from USC. She specializes in multimodal AI, focused on evaluation metrics and image generation."
+  photo: "/assets/people/yassi.png"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/yassi-abbasi-19aa0916/"
+- name: "Haodong Duan"
+  affiliation: "Shanghai AI Lab"
+  focus: "Multimodal AI"
+  links:
+    linkedin: "https://www.linkedin.com/in/haodong-duan-bb9349166/"
+    scholar: "https://scholar.google.com/citations?hl=en&user=vi3W-m8AAAAJ"
+- name: "Ulrich Bodenhofer"
+  affiliation: "QUOMATIC.AI / Univ. of Applied Sciences, Austria"
+  focus: "ML/DL, Medical/Bioinformatics"
+  links:
+    linkedin: "https://at.linkedin.com/in/ulrichbodenhofer"
+    scholar: "https://scholar.google.com/citations?user=DCuv7OEAAAAJ"
+- name: "Hasan Iqbal"
+  affiliation: "MBZUAI"
+  focus: "NLP/IR"
+  links:
+    linkedin: "https://www.linkedin.com/in/hasaniqbal777/"
+    scholar: "https://scholar.google.com/citations?user=fP77klEAAAAJ&hl=en"
+- name: "Jaewon Jung"
+  affiliation: "Seoul National University"
+  focus: "Robustness in LLMs"
+  links:
+    linkedin: "https://www.linkedin.com/in/jaewon-jung-73bab5352/"
+    scholar: "https://scholar.google.com/citations?user=LNhwfMQAAAAJ&hl=en&oi=ao"
+- name: "Nasib Ullah"
+  affiliation: "Aalto University"
+  focus: "IR, Multimodal"
+  links:
+    linkedin: "https://www.linkedin.com/in/nasib-ullah-103b4923/"
+    scholar: "https://scholar.google.com/citations?user=8gI7sGgAAAAJ&hl=en&oi=ao"
+- name: "Kunal D"
+  affiliation: "NVIDIA"
+  focus: "Multimodal AI"
+  links:
+    linkedin: "https://www.linkedin.com/in/kunaldhawan10/"
+    scholar: "https://scholar.google.com/citations?user=LLhtidwAAAAJ&hl=en"
+- name: "Hank Lee"
+  affiliation: "CMU"
+  focus: "Agentic AI"
+  links:
+    linkedin: "https://www.linkedin.com/in/hankhplee/"
+    scholar: "https://scholar.google.com/citations?user=GZzc81YAAAAJ&hl=en&oi=ao"
+- name: "Neil Shah"
+  affiliation: "Snapchat"
+  focus: "Data mining"
+  links:
+    linkedin: "https://www.linkedin.com/in/nshah171/"
+    scholar: "https://scholar.google.com/citations?user=Qut69OgAAAAJ&hl=en"
+- name: "Nirmesh Shah"
+  affiliation: "Sony Research"
+  focus: "Multimodal speech"
+  links:
+    linkedin: "https://www.linkedin.com/in/nirmesh-shah/"
+    scholar: "https://scholar.google.com/citations?user=iB_UFIYAAAAJ&hl=en"
+- name: "Nishanth Madhusudhan"
+  affiliation: "ServiceNow"
+  focus: "LLM eval & benchmarking"
+  links:
+    linkedin: "https://www.linkedin.com/in/nishanth-madhusudhan-7980651ba/"
+    scholar: "https://scholar.google.com/citations?user=wW_B-awAAAAJ&hl=en&oi=ao"
+- name: "Osman Alperen Koras"
+  affiliation: "Institute for AI in Medicine"
+  focus: "Agentic AI for medicine"
+  links:
+    linkedin: "https://www.linkedin.com/in/osmalpkoras/"
+- name: "Akhil Arora"
+  affiliation: "Aarhus University"
+  focus: "Agentic AI"
+  links:
+    linkedin: "https://www.linkedin.com/in/akhil-arora/"
+    scholar: "https://scholar.google.com/citations?user=uCrGCckAAAAJ&hl=en&oi=ao"
+- name: "Koustuv Saha"
+  affiliation: "University of Illinois"
+  focus: "Ethics in AI"
+  links:
+    linkedin: "https://www.linkedin.com/in/kous2v/"
+    scholar: "https://scholar.google.com/citations?user=tipePDkAAAAJ&hl=en&oi=ao"
+- name: "Peerat Limkonchotiwat"
+  affiliation: ""
+  focus: "SEA LLMs, benchmarks, and safety for multilingual and multimodal systems."
+  bio: "Research Fellow at AI Singapore, NUS. Leads SEA-LION, SEA-HELM, and SEA-Guard; collaborates on LLM, multimodal, safety, and dataset research. Contributor to SEACrowd and SEA-VL; invited researcher at Chulalongkorn University and SIGSEA advisory board member."
+  photo: "/assets/people/peerat.jpg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/peerat-limkonchotiwat/"
+    scholar: "https://scholar.google.com/citations?user=T-rvPZ4AAAAJ&hl=en&oi=ao"
+- name: "Taki Hasan"
+  affiliation: ""
+  focus: "Trustworthy AI and test-time adaptation for vision-language models."
+  bio: "PhD candidate at Hanyang University, South Korea. Research focuses on trustworthy AI, including efficient test-time adaptation of vision-language and multimodal models for handling distribution shifts."
+  photo: "/assets/people/taki.jpg"
+  publish: true
+  links:
+    home: "https://takihasan.github.io/"
+    scholar: "https://scholar.google.co.in/citations?hl=en&user=L5K8I1UAAAAJ&view_op=list_works&sortby=pubdate"
+- name: "Praneet Pabolu"
+  affiliation: ""
+  focus: "Reinforcement learning, multimodal architectures, and agentic systems."
+  bio: "Holds a Master’s from Cornell and leads foundation model development at Splunk, focusing on representation learning and generative reasoning for complex environments."
+  photo: "/assets/people/praneet.jpg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/deathreaper0965/"
+    scholar: "https://scholar.google.com/citations?user=aNXn0loAAAAJ"
+- name: "Dr. Pao-Ann Hsiung"
+  affiliation: ""
+  focus: "AI, IoT, and smart city governance."
+  bio: "Professor of Computer Science and Dean of the College of Engineering. His work spans AI, IoT, and smart city applications, and he previously led smart city initiatives in Chiayi City that earned international recognition."
+  photo: "/assets/people/pao_ann.jpg"
+  publish: true
+  links:
+    home: "https://www.cs.ccu.edu.tw/~pahsiung/"
+    scholar: "https://scholar.google.com/citations?user=cJwCu0IAAAAJ&hl=zh-TW"
+- name: "Bronson Bakunga"
+  affiliation:
+  focus: "Offline-first AI infrastructure for African languages and education access."
+  bio: "Ugandan ML engineer, NLP researcher, and co-founder of Crane AI Labs. He builds compact offline-first language models for low-power devices to improve education access across Sub-Saharan Africa."
+  photo: "/assets/people/bronson.jpg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/bakungabronson/"
+- name: "Sai Ashish Somayajula"
+  affiliation: ""
+  focus: "NL2SQL, enterprise analytics, and reasoning over structured and unstructured data."
+  bio: "Holds a PhD from UC San Diego and works on NL2SQL, enterprise analytics, and robust reasoning across structured and unstructured data. Served as SRW Chair for EACL 2026, where the workshop expanded submissions, mentorship, and reviewer participation."
+  photo: "/assets/people/ashish_somayajula.jpeg"
+  publish: true
+- name: "Bhargava Kumar"
+  affiliation: "TD Securities"
+  focus: "AI Strategy, Agentic Workflows & Financial Markets"
+  bio: "Director at TD Securities, where he leads the AI Practice and supports AI strategy to production delivery for financial markets. He is currently focused on building agentic solutions to support business workflows across the firm. He has co-authored papers at ICLR, ICML, and ACL, among others, and reviews for major ML and NLP conferences. He holds an MS in Operations Research from Columbia University."
+  photo: "/assets/people/bhargava-kumar.jpeg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/bhargava-kumar"
+- name: "Tejaswini Kumar"
+  affiliation: "Apple"
+  focus: "Applied AI, Generative AI & Agentic Systems"
+  bio: "Senior Engineering Program Manager at Apple with a strong interest in applied AI, particularly generative AI and agentic systems. Her published research appears at ACL, NAACL, and AACL, among other venues. She holds an MS from the Industrial Engineering and Operations Research (IEOR) department at Columbia University."
+  photo: "/assets/people/tejaswini-kumar.jpeg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/tejaswini-kumar"
+- name: "Eun Woo Im"
+  affiliation: "Arizona State University"
+  focus: "Multimodal Reasoning, Retrieval & Video Understanding"
+  bio: "Ph.D. student at ASU focused on multimodal reasoning, retrieval, and its application to video understanding."
+  photo: "/assets/people/eun-woo-im.jpg"
+  publish: true
+  links:
+    home: "https://eunwooim.github.io/"
+    scholar: "https://scholar.google.com/citations?user=_IP4HfgAAAAJ&hl=en"
+    linkedin: "https://www.linkedin.com/in/eunwooim"
+- name: "Tampu Ravi Kumar"
+  affiliation: "Arizona State University"
+  focus: "Multimodal Reasoning, QA & Audio Reasoning"
+  bio: "Ph.D. student at ASU focused on multimodal reasoning, QA over structured and unstructured data, and speech disfluency and audio reasoning."
+  photo: "/assets/people/tampu-ravi-kumar.jpeg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/tampuravi/"
+- name: "Manan Roy Choudhury"
+  affiliation: "Arizona State University"
+  focus: "LLM Reasoning, Planning & Robustness"
+  bio: "Ph.D. student at ASU focused on LLM reasoning and planning, anomaly and discrepancy detection, multi-modal robustness and perturbation analysis, and adversarial attacks in agentic frameworks."
+  photo: "/assets/people/manan-roy-choudhury.jpg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/manan-roy-choudhury-2b2093208/"
+- name: "Tejas Anvekar"
+  affiliation: "Arizona State University"
+  focus: "Personalized & Trustworthy MLLM Evaluation"
+  bio: "Ph.D. student at ASU specializing in the personalized and trustworthy evaluation of MLLMs. Develops agent-driven, explainable frameworks to identify risks and bias across diverse tasks."
+  photo: "/assets/people/tejas-anvekar.jpg"
+  publish: true
+  links:
+    home: "https://tejasanvekar.github.io/"
+    scholar: "https://scholar.google.com/citations?user=nmHPl6QAAAAJ&hl=en"
+    linkedin: "https://www.linkedin.com/in/tejas-anvekar-b88b461a4/"
+- name: "Abhijit Chakraborty"
+  affiliation: "MongoDB / Arizona State University"
+  focus: "Knowledge Graph Embeddings, Federated RAG & Trustworthy Multi-agent AI"
+  bio: "Technical Sales Director for North America Solution Consulting at MongoDB and a Computer Science Ph.D. candidate at Arizona State University's CoRAL Lab, with nearly two decades of experience building data platforms and AI systems across Fortune 500 enterprises. His research spans knowledge graph embeddings, federated retrieval-augmented generation, and trustworthy multi-agent AI, with recent work submitted to venues like NeurIPS and EMNLP. He serves the community as a NeurIPS and EMNLP 2025 reviewer, a Harvard Business Review Board of Advisors member, and an open-source contributor for Apache."
+  photo: "/assets/people/abhijit-chakraborty.jpeg"
+  publish: true
+  links:
+    home: "https://abhijit85.github.io/"
+    scholar: "https://scholar.google.com/citations?hl=en&user=H_rluhMAAAAJ"
+    linkedin: "https://www.linkedin.com/in/abhijitchak/"
+- name: "Yash Shah"
+  affiliation: "JPGlobal / Arizona State University"
+  focus: "Diffusion Language Models, Federated RAG & Reliable Agentic AI"
+  bio: "Applied AI Intern at JPGlobal and an M.S. Computer Science thesis candidate at Arizona State University, working on scalable AI systems. His research spans diffusion language models, federated RAG, and reliable agentic AI systems, with work accepted at ACL and EACL."
+  photo: "/assets/people/yash-shah.jpeg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/yash-shah-472033302"
+- name: "Ashish Raj Shekhar"
+  affiliation: "Arizona State University"
+  focus: "AI in Education, AI Safety & Multi-agent Systems"
+  bio: "M.S. Computer Science student at Arizona State University's CoRAL Lab, advised by Dr. Vivek Gupta. His research spans AI in education, AI safety, and multi-agent systems, with work accepted at EACL and ACL. He previously worked as a Data Engineer at Amazon and LendingKart."
+  photo: "/assets/people/ashish-raj-shekhar.jpeg"
+  publish: true
+  links:
+    linkedin: "https://in.linkedin.com/in/shekharashishraj"
+- name: "Shiven Agarwal"
+  affiliation: "Arizona State University"
+  focus: "Multi-agent systems, LLM evaluation and robustness, AI safety, and privacy-preserving machine learning."
+  bio: "Master's student in Computer Science at Arizona State University conducting research in the CoRAL Lab under Dr. Vivek Gupta. His work spans multi-agent systems, LLM evaluation and robustness, AI safety, and privacy-preserving machine learning, with a focus on taking research systems from paper to deployed product. He is the first author of GamED.AI, a multi-agent framework for automated educational game generation accepted to the ACL 2026 System Demonstrations track, and has additional work published at EACL 2026. Prior to graduate studies, he spent three years as a software engineer building healthcare technology platforms."
+  photo: "/assets/people/shiven-agarwal.jpeg"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/shiven-agarwal/"
+- name: "Adarsh Singh"
+  affiliation: "Arizona State University"
+  focus: "Information retrieval over structured data and retrieval-augmented question answering."
+  bio: "Specializing in Information Retrieval over structured data and retrieval-augmented question answering. Focuses on retrieval, reranking, and representation learning methods that enable robust and scalable reasoning over structured knowledge."
+  photo: "/assets/people/adarsh-singh.png"
+  publish: true
+  links:
+    linkedin: "https://www.linkedin.com/in/asing725/"

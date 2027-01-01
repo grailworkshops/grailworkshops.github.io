@@ -1,0 +1,92 @@
+<section id="submission" class="section alt" data-animate>
+  <div class="section-title">
+    <!-- <p class="eyebrow">{{ site.data.y2026.submission.eyebrow }}</p> -->
+    <h2>{{ site.data.y2026.submission.title }}</h2>
+  </div>
+  <div class="split">
+    <div>
+      <p>{{ site.data.y2026.submission.lead }}</p>
+      {% if include.mode == "summary" and site.data.y2026.submission.summary %}
+        <div class="callout">
+          <h3>{{ site.data.y2026.submission.summary.title }}</h3>
+          <ul>
+            {% for item in site.data.y2026.submission.summary.bullets %}
+              <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% else %}
+        <ul class="checklist">
+          {% for item in site.data.y2026.submission.checklist %}
+            <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </div>
+    <div class="callout" id="submit">
+      <h3>{{ site.data.y2026.submission.portal.title }}</h3>
+      <p>{{ site.data.y2026.submission.portal.description }}</p>
+      {% assign primary_href = site.data.y2026.submission.portal.primary_href %}
+      {% if primary_href == nil or primary_href == "" or primary_href == "#" %}
+        <span class="btn primary disabled" aria-disabled="true">{{ site.data.y2026.submission.portal.primary_label }}</span>
+      {% elsif primary_href contains "http://" or primary_href contains "https://" %}
+        <a class="btn primary" href="{{ primary_href }}" target="_blank" rel="noopener">{{ site.data.y2026.submission.portal.primary_label }}</a>
+      {% else %}
+        <a class="btn primary" href="{{ primary_href | relative_url }}">{{ site.data.y2026.submission.portal.primary_label }}</a>
+      {% endif %}
+
+      {% assign secondary_href = site.data.y2026.submission.portal.secondary_href %}
+      {% assign secondary_label = site.data.y2026.submission.portal.secondary_label %}
+      {% if secondary_href and secondary_href != "" and secondary_label and secondary_label != "" %}
+        {% if secondary_href contains "http://" or secondary_href contains "https://" %}
+          <a class="btn ghost" href="{{ secondary_href }}" target="_blank" rel="noopener">{{ secondary_label }}</a>
+        {% assign secondary_href_first = secondary_href | slice: 0, 1 %}
+        {% elsif secondary_href_first == "#" %}
+          <a class="btn ghost" href="{{ secondary_href }}">{{ secondary_label }}</a>
+        {% else %}
+          <a class="btn ghost" href="{{ secondary_href | relative_url }}">{{ secondary_label }}</a>
+        {% endif %}
+      {% endif %}
+    </div>
+  </div>
+  {% if include.mode != "summary" and (site.data.y2026.submission.paper_types or site.data.y2026.submission.how_to_submit) %}
+    <div class="grid submission-extras">
+      {% if site.data.y2026.submission.paper_types %}
+        <article class="submission-card">
+          <h3>What you can submit</h3>
+          <div class="submission-types">
+            {% for item in site.data.y2026.submission.paper_types %}
+              <div class="submission-type">
+                <strong>{{ item.title }}</strong>
+                <span>{{ item.description }}</span>
+              </div>
+            {% endfor %}
+          </div>
+        </article>
+      {% endif %}
+      {% if site.data.y2026.submission.how_to_submit %}
+        <article class="submission-card">
+          <h3>How to submit</h3>
+          <ol class="submission-steps">
+            {% for step in site.data.y2026.submission.how_to_submit %}
+              <li>
+                <strong>{{ step.title }}</strong>
+                <span>{{ step.description }}</span>
+              </li>
+            {% endfor %}
+          </ol>
+        </article>
+      {% endif %}
+    </div>
+  {% endif %}
+  {% if include.mode != "summary" %}
+    <div class="policy-grid">
+      {% for item in site.data.y2026.submission.policies %}
+        <div>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+</section>

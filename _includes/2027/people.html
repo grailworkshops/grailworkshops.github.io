@@ -1,0 +1,17 @@
+<div class="people">
+  {% for p in include.people %}
+    <article class="person">
+      {% if p.photo and p.photo != "" %}
+        <img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" width="120" height="120" loading="lazy" />
+      {% else %}
+        {% assign parts = p.name | split: " " %}
+        <div class="initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</div>
+      {% endif %}
+      <div>
+        <h3>{% if p.links.home and p.links.home != "" %}<a href="{{ p.links.home }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+        <p class="org">{{ p.org }}</p>
+        {% unless include.compact %}<p>{{ p.bio }}</p>{% include 2027/profile-links.html links=p.links name=p.name %}{% endunless %}
+      </div>
+    </article>
+  {% endfor %}
+</div>

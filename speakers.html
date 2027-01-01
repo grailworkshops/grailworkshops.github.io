@@ -1,0 +1,15 @@
+---
+layout: default
+title: "Speakers"
+seo_title: "Invited Speakers & Panelists | GRAIL-V 2027 at CVPR"
+description: "Invited speakers and industry panelists at GRAIL-V 2027, the CVPR workshop on visual retrieval, multimodal memory, and agentic reasoning."
+lead: "The lineup may change."
+permalink: /speakers/
+---
+{% assign live = site.data.speakers | where: "publish", true %}
+{% assign talks = live | where: "group", "talk" %}
+{% assign panel = live | where: "group", "panel" %}
+<section class="wrap block"><h2>Invited speakers</h2>{% include 2027/people.html people=talks %}</section>
+<section class="wrap block"><h2>Industry panel</h2>{% include 2027/people.html people=panel %}
+  <p>Looking for last year? See the <a href="{{ '/2026/speakers/' | relative_url }}">2026 speakers and committee</a>.</p>
+</section>

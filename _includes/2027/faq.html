@@ -1,0 +1,5 @@
+<div class="faq">
+  {% for q in include.questions %}
+    <details><summary>{{ q.question }}</summary><p>{{ q.answer }}</p></details>
+  {% endfor %}
+</div>

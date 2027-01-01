@@ -4,7 +4,17 @@
 
 Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ CVPR 2026`. The site is audience-first: authors, students, attendees, and sponsors, not workshop reviewers.
 
-## Current State
+## Two Editions (since January 2027)
+
+- **2027 is the default site** at `/`: data in `_data/*.yml`, templates in `_includes/2027/`, `_layouts/default.html`, styles in `assets/css/styles.css`.
+- **2026 is a frozen archive** at `/2026/`: pages in `2026/`, data in `_data/y2026/`, templates in `_includes/2026/`, `_layouts/archive-2026.html`, styles in `assets/css/styles-2026.css`. Do not redesign it. Sections below describe the 2026 edition; prefix their paths accordingly.
+- The year dropdown in the header reads `_data/editions.yml`.
+- `/papers/`, `/venue/`, and `/updates/` redirect to their 2026 pages. Replace a redirect when 2027 has its own page.
+- 2027 content comes from the workshop proposal. All listed speakers and panelists are confirmed, including Deva Ramanan, Dieter Fox, and Christopher Clark, whom the proposal marked as tentative.
+- Set `openreview_url` in `_data/site.yml` to turn on the Submit button. Once CVPR assigns the day, follow the comment above `event` in `_data/site.yml`.
+- The hero photo is public domain (Wikimedia Commons, "Downtown seattle from Kerry Park.JPG"), so it needs no credit.
+
+## Current State (2026 edition)
 
 - Public site URL: `https://grailworkshops.github.io/`
 - Local dev command: `bundle exec jekyll serve --config _config.yml,_config.dev.yml --port 4001`
@@ -19,7 +29,7 @@ Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ C
 - Reusable sections: `_includes/sections/*.html`
 - Layout + SEO/event schema: `_layouts/default.html`
 - Styling and interactions: `assets/css/styles.css`, `assets/js/script.js`
-- Search index: `search.json`
+- Search index: `zz-search.json`, served at `/search.json`. Jekyll renders pages in filename order, so keep the `zz-` prefix or later pages are indexed as raw Liquid.
 - Verification/SEO infra: `robots.txt`, `sitemap.xml`, `googlee291917ace764fa0.html`
 
 ## Recent Work Completed
@@ -91,3 +101,4 @@ Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ C
 - Untracked files remain in `assets/people/` and repo root (poster images, CSV exports); avoid committing them unless explicitly requested.
 - Deadline visuals depend on CSS/JS cache busting by GitHub Pages/browser; verify in Safari and Chrome after deadline changes.
 - Keep `PROJECT_MEMORY.md` updated when deadlines, visible speakers, committee members, or deployment/SEO behavior changes.
+- 2027 content comes from the workshop proposal: topics in `_data/topics.yml`, challenge timeline in `_data/challenge_dates.yml`. Budget, room, and reviewer-recruitment plans are internal and stay off the site. Oracle is the 2027 sponsor (`_data/sponsors.yml`).

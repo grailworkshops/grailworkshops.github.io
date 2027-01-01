@@ -1,0 +1,10 @@
+<h2>Topics of interest</h2>
+<p class="intro">Topics include, but are not limited to:</p>
+<div class="topics">
+  {% for a in site.data.topics %}
+    <div>
+      <h3>{{ a.title }}</h3>
+      <ul>{% for i in a.items %}<li>{{ i }}</li>{% endfor %}</ul>
+    </div>
+  {% endfor %}
+</div>
