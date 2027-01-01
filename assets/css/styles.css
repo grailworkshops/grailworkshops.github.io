@@ -25,6 +25,13 @@ body {
   font: 400 1.0625rem/1.65 Figtree, system-ui, sans-serif;
   color: var(--ink);
   background: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 0 auto;
 }
 
 body.no-scroll {
@@ -89,6 +96,14 @@ h3 {
 .skip:focus {
   left: 12px;
   top: 12px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 
 /* ===== Header ===== */
@@ -560,26 +575,45 @@ h3 {
   font-weight: 600;
 }
 
-.profile-icons {
+.profile-links {
   display: flex;
-  gap: 4px;
-  margin: 6px 0 0 -8px;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 8px;
 }
 
-.profile-icons a {
-  display: grid;
-  place-content: center;
-  width: 36px;
-  height: 36px;
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 0;
   color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
 }
 
-.profile-icons a:hover {
-  color: var(--teal);
+.profile-links a:hover {
+  color: var(--navy);
+  text-decoration: underline;
 }
 
-.profile-icons svg {
-  width: 20px;
+.profile-links svg {
+  width: 18px;
+}
+
+.profile-links .home svg {
+  fill: none;
+  stroke: var(--teal);
+  stroke-width: 2;
+}
+
+.profile-links .scholar svg {
+  fill: #4285f4;
+}
+
+.profile-links .linkedin svg {
+  fill: #0a66c2;
 }
 
 /* Home page: photo on top, name below */
@@ -874,6 +908,19 @@ h3 {
 }
 
 @media (max-width: 400px) {
+  .profile-links {
+    column-gap: 10px;
+  }
+
+  .profile-links a {
+    gap: 5px;
+    font-size: 0.875rem;
+  }
+
+  .profile-links svg {
+    width: 16px;
+  }
+
   .nav {
     gap: 6px;
   }

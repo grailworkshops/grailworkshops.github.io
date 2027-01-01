@@ -4,35 +4,35 @@
   group: "talk"
   publish: true
   org: "University of Texas at Austin"
-  bio: "Works on egocentric perception and long-video understanding, including how visual experience and memory support reasoning and embodied interaction."
+  bio: "Egocentric perception and long-video understanding, including how visual experience and memory support reasoning and embodied interaction."
   photo: "/assets/people/kristen.jpg"
   links: { home: "https://www.cs.utexas.edu/~grauman/" }
 - name: "Deva Ramanan"
   group: "talk"
   publish: true
   org: "Carnegie Mellon University"
-  bio: "Works on visual perception and temporal understanding, and on using scene understanding for reasoning and action."
+  bio: "Visual perception and temporal understanding, and the use of scene understanding for reasoning and action."
   photo: "/assets/people/deva-ramanan.webp"
   links: { home: "https://www.cs.cmu.edu/~deva/" }
 - name: "Cordelia Schmid"
   group: "talk"
   publish: true
   org: "Inria / Google Research"
-  bio: "Works on visual recognition and multimodal learning, with expertise in visual representations, retrieval, and video-language understanding."
+  bio: "Visual recognition and multimodal learning, with expertise in visual representations, retrieval, and video-language understanding."
   photo: "/assets/people/cordelia-schmid.webp"
   links: { home: "https://cordeliaschmid.github.io/" }
 - name: "Gedas Bertasius"
   group: "talk"
   publish: true
   org: "UNC Chapel Hill"
-  bio: "Works on multimodal video understanding and behavior-grounded action, including active observation, temporal memory, and self-correcting visual reasoning."
+  bio: "Multimodal video understanding and behavior-grounded action, including active observation, temporal memory, and self-correcting visual reasoning."
   photo: "/assets/people/gedas-bertasius.webp"
   links: { home: "https://www.gedasbertasius.com/" }
 - name: "Dan Roth"
   group: "talk"
   publish: true
   org: "University of Pennsylvania"
-  bio: "Works on machine learning, knowledge representation, and reasoning, including how retrieved information supports grounded decisions and verification."
+  bio: "Machine learning, knowledge representation, and reasoning, including how retrieved information supports grounded decisions and verification."
   photo: "/assets/people/dan_roth.jpg"
   links: { home: "https://www.cis.upenn.edu/~danroth/" }
 - name: "Sujith Ravi"
@@ -48,12 +48,12 @@
   org: "AIM Intelligence"
   bio: "Co-founder and CTO. Brings an industry perspective on AI red-teaming, guardrails, and agent security."
   photo: "/assets/people/haon-park.webp"
-  links: { home: "https://www.mwcbarcelona.com/agenda/speakers/17186-haon-park" }
+  links: { home: "https://www.aim-intelligence.com/" }
 - name: "Dieter Fox"
   group: "panel"
   publish: true
   org: "University of Washington / Ai2"
-  bio: "Works on probabilistic perception, state estimation, and robotics foundation models, including how robots reason and act under uncertain observations."
+  bio: "Probabilistic perception, state estimation, and robotics foundation models, including how robots reason and act under uncertain observations."
   photo: "/assets/people/dieter-fox.webp"
   links: { home: "https://www.cs.washington.edu/people/faculty/dieter-fox/" }
 - name: "Christopher Clark"

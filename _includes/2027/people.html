@@ -10,7 +10,7 @@
       <div>
         <h3>{% if p.links.home %}<a href="{{ p.links.home }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
         <p class="org">{{ p.org }}</p>
-        {% unless include.compact %}<p>{{ p.bio }}</p>{% include profile-icons.html links=p.links %}{% endunless %}
+        {% unless include.compact %}<p>{{ p.bio }}</p>{% include 2027/profile-links.html links=p.links name=p.name %}{% endunless %}
       </div>
     </article>
   {% endfor %}
