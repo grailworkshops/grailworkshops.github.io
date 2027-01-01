@@ -1,4 +1,4 @@
-# 2027 program committee: the proposal's list plus later additions. One link per person: homepage or LinkedIn.
+# 2027 program committee: the proposal's list plus later additions. One link per person: homepage or LinkedIn. org and href are optional.
 - { name: "Karan Dua", org: "Oracle", href: "https://www.linkedin.com/in/karandua93/" }
 - { name: "Olena Burda-Lassen", org: "Sonepar", href: "https://www.linkedin.com/in/olena-burda-lassen-ph-d-7b99122/" }
 - { name: "Meizhu Liu", org: "Oracle", href: "https://www.linkedin.com/in/meizhu-liu-b4324410/" }
@@ -25,3 +25,20 @@
 - { name: "Monorama Swain", org: "Johannes Kepler University Linz", href: "https://www.jku.at/en/institute-of-computational-perception/about-us/people/monorama-swain/" }
 - { name: "Tejaswini Kumar", org: "Apple", href: "https://www.linkedin.com/in/tejaswini-kumar" }
 - { name: "Barry Menglong Yao", org: "UC Davis", href: "https://barry-yao.netlify.app/" }
+- { name: "Hansa Meghwani", org: "Oracle", href: "https://www.linkedin.com/in/hansa-meghwani-b5397414b/" }
+- { name: "Matthew Rowe", href: "https://www.linkedin.com/in/matthew-rowe-518aa13/" }
+- { name: "Peerat Limkonchotiwat", org: "AI Singapore", href: "https://www.linkedin.com/in/peerat-limkonchotiwat/" }
+- { name: "Taki Hasan", org: "Hanyang University", href: "https://takihasan.github.io/" }
+- { name: "Pao-Ann Hsiung", org: "National Chung Cheng University", href: "https://www.cs.ccu.edu.tw/~pahsiung/" }
+- { name: "Bronson Bakunga", org: "Crane AI Labs", href: "https://www.linkedin.com/in/bakungabronson/" }
+- { name: "Sai Ashish Somayajula", org: "Oracle" }
+- { name: "Bhargava Kumar", org: "TD Securities", href: "https://www.linkedin.com/in/bhargava-kumar" }
+- { name: "Eun Woo Im", org: "Arizona State University", href: "https://eunwooim.github.io/" }
+- { name: "Tampu Ravi Kumar", org: "Arizona State University", href: "https://www.linkedin.com/in/tampuravi/" }
+- { name: "Manan Roy Choudhury", org: "Arizona State University", href: "https://www.linkedin.com/in/manan-roy-choudhury-2b2093208/" }
+- { name: "Tejas Anvekar", org: "Arizona State University", href: "https://tejasanvekar.github.io/" }
+- { name: "Abhijit Chakraborty", org: "MongoDB / Arizona State University", href: "https://abhijit85.github.io/" }
+- { name: "Yash Shah", org: "JPGlobal / Arizona State University", href: "https://www.linkedin.com/in/yash-shah-472033302" }
+- { name: "Ashish Raj Shekhar", org: "Arizona State University", href: "https://in.linkedin.com/in/shekharashishraj" }
+- { name: "Shiven Agarwal", org: "Arizona State University", href: "https://www.linkedin.com/in/shiven-agarwal/" }
+- { name: "Adarsh Singh", org: "Arizona State University", href: "https://www.linkedin.com/in/asing725/" }

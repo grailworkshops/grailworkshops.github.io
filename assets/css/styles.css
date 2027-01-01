@@ -620,7 +620,8 @@ h3 {
   color: var(--muted);
 }
 
-.committee a {
+.committee a,
+.committee strong {
   display: block;
   color: var(--navy);
   font-weight: 600;

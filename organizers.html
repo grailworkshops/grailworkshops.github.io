@@ -10,7 +10,7 @@ permalink: /organizers/
   <h2>Program committee</h2>
   <ul class="committee">
     {% for m in site.data.committee %}
-      <li><a href="{{ m.href }}">{{ m.name }}</a> {{ m.org }}</li>
+      <li>{% if m.href %}<a href="{{ m.href }}">{{ m.name }}</a>{% else %}<strong>{{ m.name }}</strong>{% endif %} {{ m.org }}</li>
     {% endfor %}
   </ul>
 </section>
