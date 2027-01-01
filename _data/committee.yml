@@ -1,5 +1,6 @@
 # 2027 program committee: the proposal's list plus later additions. One link per person: homepage or LinkedIn. org and href are optional.
 - { name: "Karan Dua", org: "Oracle", href: "https://www.linkedin.com/in/karandua93/" }
+- { name: "Jyotika Singh", org: "Oracle", href: "https://linkedin.com/in/jyotikasingh" }
 - { name: "Olena Burda-Lassen", org: "Sonepar", href: "https://www.linkedin.com/in/olena-burda-lassen-ph-d-7b99122/" }
 - { name: "Meizhu Liu", org: "Oracle", href: "https://www.linkedin.com/in/meizhu-liu-b4324410/" }
 - { name: "Ziyan Jiang", org: "UC Santa Barbara", href: "https://xmhzz2018.github.io" }
@@ -26,7 +27,7 @@
 - { name: "Tejaswini Kumar", org: "Apple", href: "https://www.linkedin.com/in/tejaswini-kumar" }
 - { name: "Barry Menglong Yao", org: "UC Davis", href: "https://barry-yao.netlify.app/" }
 - { name: "Hansa Meghwani", org: "Oracle", href: "https://www.linkedin.com/in/hansa-meghwani-b5397414b/" }
-- { name: "Matthew Rowe", href: "https://www.linkedin.com/in/matthew-rowe-518aa13/" }
+- { name: "Matthew Rowe", org: "Oracle", href: "https://www.linkedin.com/in/matthew-rowe-518aa13/" }
 - { name: "Peerat Limkonchotiwat", org: "AI Singapore", href: "https://www.linkedin.com/in/peerat-limkonchotiwat/" }
 - { name: "Taki Hasan", org: "Hanyang University", href: "https://takihasan.github.io/" }
 - { name: "Pao-Ann Hsiung", org: "National Chung Cheng University", href: "https://www.cs.ccu.edu.tw/~pahsiung/" }
