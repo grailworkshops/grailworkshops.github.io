@@ -1,0 +1,21 @@
+---
+layout: default
+title: "Program"
+seo_title: "Workshop Program & Schedule | GRAIL-V 2027 at CVPR"
+description: "Tentative half-day program for GRAIL-V 2027 at CVPR in Seattle: five invited talks, contributed papers, posters, and an industry panel."
+lead: "A half-day workshop on June 20 or 21, 2027, in Seattle."
+permalink: /program/
+---
+<section class="wrap block">
+  <p class="notice"><strong>Tentative schedule.</strong> Times are based on last year's program. The final day, room, and times will be set by CVPR.</p>
+  <ol class="schedule">
+    {% for i in site.data.program %}
+      <li{% if i.type %} class="{{ i.type }}"{% endif %}><span class="time">{{ i.time }}</span><div><h2>{{ i.title }}</h2>{% if i.note %}<p>{{ i.note }}</p>{% endif %}</div></li>
+    {% endfor %}
+  </ol>
+  <div class="prose">
+    <p>Invited speakers will talk about open problems in visual understanding, memory, and agentic reasoning, and how their labs are approaching them. Each talk includes time for questions. Selected papers will be presented as short talks, and all accepted papers as posters.</p>
+    <p>The panel will discuss what it takes to use visual agents in practice, including how systems communicate uncertainty, accept corrections, and keep people involved when a decision matters.</p>
+    <p>Looking for last year? See the <a href="{{ '/2026/program/' | relative_url }}">2026 program and slides</a>.</p>
+  </div>
+</section>

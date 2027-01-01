@@ -1,0 +1,29 @@
+<section id="about" class="section" data-animate>
+  <div class="section-title">
+    <p class="eyebrow">{{ site.data.y2026.about.eyebrow }}</p>
+    <h2>{{ site.data.y2026.about.title }}</h2>
+  </div>
+  <div class="split">
+    <div>
+      {% for paragraph in site.data.y2026.about.paragraphs %}
+        <p>{{ paragraph }}</p>
+      {% endfor %}
+    </div>
+    <div class="callout">
+      <h3>{{ site.data.y2026.about.callout.title }}</h3>
+      <ul>
+        {% for item in site.data.y2026.about.callout.items %}
+          <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+  {% unless include.hide_tracks %}
+    <div class="tracks">
+      <span class="tag">{{ site.data.y2026.about.tracks.primary_label }}</span>
+      <p>{{ site.data.y2026.about.tracks.primary }}</p>
+      <span class="tag">{{ site.data.y2026.about.tracks.secondary_label }}</span>
+      <p>{{ site.data.y2026.about.tracks.secondary }}</p>
+    </div>
+  {% endunless %}
+</section>

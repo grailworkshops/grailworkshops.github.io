@@ -1,0 +1,13 @@
+---
+layout: default
+title: "Speakers"
+seo_title: "Invited Speakers & Panelists | GRAIL-V 2027 at CVPR"
+description: "Invited speakers and industry panelists at GRAIL-V 2027, including Kristen Grauman, Deva Ramanan, Cordelia Schmid, Gedas Bertasius, and Dan Roth."
+lead: "Invited speakers and industry panelists for 2027. The lineup may change."
+permalink: /speakers/
+---
+{% assign live = site.data.speakers | where: "publish", true %}
+{% assign talks = live | where: "group", "talk" %}
+{% assign panel = live | where: "group", "panel" %}
+<section class="wrap block"><h2>Invited speakers</h2>{% include 2027/people.html people=talks %}</section>
+<section class="wrap block"><h2>Industry panel</h2>{% include 2027/people.html people=panel %}</section>

@@ -1,5 +1,5 @@
-title: "GRAIL-V at CVPR 2026"
-description: "Grounded Retrieval & Agentic Intelligence for Vision-Language. Accepted papers appear in the CVPR 2026 Workshop Proceedings."
+title: "GRAIL-V 2027"
+description: "GRAIL-V 2027 is a CVPR 2027 workshop in Seattle on grounded retrieval, multimodal memory, and agentic reasoning for vision-language systems."
 baseurl: ""
 url: "https://grailworkshops.github.io"
 markdown: kramdown
@@ -10,6 +10,8 @@ plugins:
 exclude:
   - legacy
   - README.md
+  - AGENTS.md
+  - PROJECT_MEMORY.md
   - EDITING_GUIDE.md
   - Gemfile
   - Gemfile.lock

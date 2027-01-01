@@ -1,0 +1,5 @@
+# Proposed challenge timeline. Same format as dates.yml.
+- { title: "Data access, baselines, and rules", date: "January 15, 2027", status: "tentative" }
+- { title: "Archival challenge reports", date: "March 1, 2027", status: "tentative" }
+- { title: "Final entries", date: "March 15, 2027", status: "tentative", key: true }
+- { title: "Results", date: "March 25, 2027", status: "tentative" }

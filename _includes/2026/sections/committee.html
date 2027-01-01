@@ -1,0 +1,55 @@
+<section id="committee" class="section alt" data-animate>
+  <div class="section-title">
+    <!-- <p class="eyebrow">Program committee</p> -->
+    <h2>Program Committee</h2>
+  </div>
+  {% assign published_committee = site.data.y2026.committee | where_exp: "m", "m.publish == true" %}
+  {% if published_committee.size == 0 %}
+    <div class="callout">
+      <h3>Program committee to be announced</h3>
+      <p>We will post the confirmed PC members here. Watch the Updates page for announcements.</p>
+      <a class="btn ghost" href="{{ '/2026/updates/' | relative_url }}">See updates</a>
+    </div>
+  {% else %}
+    <div class="grid organizers committee-grid">
+      {% for member in published_committee %}
+        {% assign profile_url = member.profile %}
+        {% if profile_url == nil or profile_url == "" %}
+          {% if member.links %}
+            {% if member.links.linkedin and member.links.linkedin != "" %}
+              {% assign profile_url = member.links.linkedin %}
+            {% elsif member.links.home and member.links.home != "" %}
+              {% assign profile_url = member.links.home %}
+            {% elsif member.links.scholar and member.links.scholar != "" %}
+              {% assign profile_url = member.links.scholar %}
+            {% endif %}
+          {% endif %}
+        {% endif %}
+        <article{% if profile_url and profile_url != "" %} class="profile-card" data-profile="{{ profile_url }}"{% endif %}>
+          {% if member.photo and member.photo != "" %}
+            <img class="avatar-photo" src="{{ member.photo | relative_url }}" alt="{{ member.name }}" />
+          {% else %}
+            {% assign name_parts = member.name | split: " " %}
+            {% assign first_initial = name_parts[0] | slice: 0, 1 %}
+            {% assign last_initial = name_parts | last | slice: 0, 1 %}
+            <div class="avatar">{{ first_initial }}{{ last_initial }}</div>
+          {% endif %}
+          {% if profile_url and profile_url != "" %}
+            <h3><a class="profile-link" href="{{ profile_url }}" target="_blank" rel="noopener">{{ member.name }}</a></h3>
+          {% else %}
+            <h3>{{ member.name }}</h3>
+          {% endif %}
+          {% if member.affiliation %}
+            <p>{{ member.affiliation }}</p>
+          {% endif %}
+          {% if member.bio and member.bio != "" %}
+            <span class="committee-bio">{{ member.bio }}</span>
+          {% elsif member.focus %}
+            <span class="committee-bio">{{ member.focus }}</span>
+          {% endif %}
+          {% include profile-icons.html links=member.links %}
+        </article>
+      {% endfor %}
+    </div>
+  {% endif %}
+</section>

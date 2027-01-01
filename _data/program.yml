@@ -1,52 +1,13 @@
-- time: "07:30 AM - 07:45 AM"
-  title: "Welcome & Opening Remarks"
-  description: "Organizing Committee"
-- time: "07:45 AM - 08:15 AM"
-  title: "Invited Talk 1"
-  talk_title: "AI for Data and Data for AI"
-  description: "Dan Roth (Oracle AI)"
-  resources:
-    - label: "Download slides"
-      format: "PPTX"
-      href: "/assets/slides/dan-roth-ai-for-data-and-data-for-ai-grail-v-2026.pptx"
-      download: true
-- time: "08:15 AM - 08:45 AM"
-  title: "Invited Talk 2"
-  talk_title: "Grounding Temporal Reasoning in Video Evidence"
-  description: "Kristen Grauman (UT Austin)"
-- time: "08:45 AM - 09:00 AM"
-  title: "Coffee Break"
-  description: "Coffee available during this short break."
-- time: "09:00 AM - 09:30 AM"
-  title: "Invited Talk 3"
-  talk_title: "MetaCLIP: Open, Scalable Data Curation for Vision-Language Models"
-  description: "Scott Wen-tau Yih (Meta)"
-  resources:
-    - label: "Download slides"
-      format: "PDF"
-      href: "/assets/slides/scott-yih-metaclip-grail-v-2026.pdf"
-      download: true
-- time: "09:30 AM - 10:00 AM"
-  title: "Invited Talk 4"
-  talk_title: "Long-Horizon Video Reasoning and Generation"
-  description: "Mohit Bansal (UNC Chapel Hill)"
-- time: "10:00 AM - 11:00 AM"
-  title: "Coffee Break & Poster Session"
-  description: "Coffee available during this window."
-  highlight_note: "Posters will be in Exhibit Hall A, boards 188-207."
-- time: "11:00 AM - 11:15 AM"
-  title: "Paper Presentation"
-  description: ""
-- time: "11:15 AM - 12:15 PM"
-  title: "Industry Panel"
-  talk_title: "From Understanding to Action: Building the next AI frontier with Multimodal Agents, World Models, and Real-world Intelligence"
-  people:
-    - "Sujith Ravi"
-    - "Vijay Krishnan"
-    - "Scott Wen-Tau Yih"
-    - "Kenneth Marino"
-    - "Ming-Hsuan Yang"
-  description: "Moderated by Sujith Ravi with panelists Vijay Krishnan, Scott Wen-Tau Yih, Kenneth Marino, and Ming-Hsuan Yang."
-- time: "12:15 PM - 12:30 PM"
-  title: "Thanks & Closing Remarks"
-  description: "Organizing Committee"
+# Tentative half-day outline, based on the 2026 timings.
+# type: talk | break | panel (optional, controls the color)
+- { time: "7:30 – 7:40", title: "Welcome and opening remarks" }
+- { time: "7:40 – 8:05", title: "Invited talk 1", type: "talk" }
+- { time: "8:05 – 8:30", title: "Invited talk 2", type: "talk" }
+- { time: "8:30 – 8:55", title: "Invited talk 3", type: "talk" }
+- { time: "8:55 – 9:10", title: "Coffee break", type: "break" }
+- { time: "9:10 – 9:35", title: "Invited talk 4", type: "talk" }
+- { time: "9:35 – 10:00", title: "Invited talk 5", type: "talk" }
+- { time: "10:00 – 11:00", title: "Coffee and poster session", type: "break" }
+- { time: "11:00 – 11:15", title: "Contributed papers" }
+- { time: "11:15 – 12:15", title: "Industry panel", type: "panel", note: "Audience questions through Slido and in person." }
+- { time: "12:15 – 12:30", title: "Awards and closing" }

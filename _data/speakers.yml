@@ -1,147 +1,65 @@
+# Only publish: true entries appear. Set publish: false to hide someone.
+# group: "talk" (invited speaker) or "panel" (industry panelist)
 - name: "Kristen Grauman"
+  group: "talk"
+  publish: true
   org: "University of Texas at Austin"
-  focus: "Video understanding, long-horizon grounding"
-  bio: "Leads work on egocentric video understanding and retrieval at scale, with a focus on long-horizon grounding and efficient perception."
-  initials: "KG"
-  publish: true
-  profile: ""
+  bio: "Works on egocentric perception and long-video understanding, including how visual experience and memory support reasoning and embodied interaction."
   photo: "/assets/people/kristen.jpg"
-  links:
-    home: "https://www.cs.utexas.edu/~grauman/"
-    scholar: "https://scholar.google.com/citations?user=Jp6Mz1sAAAAJ&hl=en"
-    linkedin: ""
-- name: "Mohit Bansal"
-  org: "University of North Carolina at Chapel Hill"
-  focus: "Multimodal generation, agentic reasoning"
-  bio: "Researches multimodal language/vision agents, grounded reasoning, and controllable generation for real-world tasks."
-  initials: "MB"
+  links: { home: "https://www.cs.utexas.edu/~grauman/" }
+- name: "Deva Ramanan"
+  group: "talk"
   publish: true
-  profile: ""
-  photo: "/assets/people/mohitbansal2025.png"
-  links:
-    home: "https://www.cs.unc.edu/~mbansal/"
-    scholar: "https://scholar.google.com/citations?hl=en&user=DN8QtscAAAAJ&view_op=list_works"
-    linkedin: "https://www.linkedin.com/in/mohitbansalnlp/"
-- name: "Yunyao Li"
-  org: "Adobe"
-  focus: "Knowledge graphs, enterprise retrieval"
-  bio: "Builds robust enterprise retrieval systems combining knowledge graphs and multimodal signals for production-scale applications."
-  initials: "YL"
-  publish: false
-  profile: ""
-  photo: "/assets/people/yunyaoli.jpeg"
-  links:
-    home: "https://yunyaoli.github.io/"
-    scholar: "https://scholar.google.com/citations?hl=en&user=u5LmeasAAAAJ&view_op=list_works&sortby=pubdate"
-    linkedin: "https://www.linkedin.com/in/yunyao-li/"
+  org: "Carnegie Mellon University"
+  bio: "Works on visual perception and temporal understanding, and on using scene understanding for reasoning and action."
+  photo: "/assets/people/deva-ramanan.webp"
+  links: { home: "https://www.cs.cmu.edu/~deva/" }
+- name: "Cordelia Schmid"
+  group: "talk"
+  publish: true
+  org: "Inria / Google Research"
+  bio: "Works on visual recognition and multimodal learning, with expertise in visual representations, retrieval, and video-language understanding."
+  photo: "/assets/people/cordelia-schmid.webp"
+  links: { home: "https://cordeliaschmid.github.io/" }
+- name: "Gedas Bertasius"
+  group: "talk"
+  publish: true
+  org: "UNC Chapel Hill"
+  bio: "Works on multimodal video understanding and behavior-grounded action, including active observation, temporal memory, and self-correcting visual reasoning."
+  photo: "/assets/people/gedas-bertasius.webp"
+  links: { home: "https://www.gedasbertasius.com/" }
 - name: "Dan Roth"
-  org: "University of Pennsylvania / Oracle AI"
-  focus: "Grounded reasoning, robust inference"
-  bio: "Pioneer in structured, grounded reasoning and robust inference for language/vision systems deployed in real settings."
-  initials: "DR"
+  group: "talk"
   publish: true
-  profile: ""
+  org: "University of Pennsylvania"
+  bio: "Works on machine learning, knowledge representation, and reasoning, including how retrieved information supports grounded decisions and verification."
   photo: "/assets/people/dan_roth.jpg"
-  links:
-    home: "https://www.cis.upenn.edu/~danroth/"
-    scholar: "https://scholar.google.com/citations?hl=en&user=E-bpPWgAAAAJ"
-    linkedin: "https://www.linkedin.com/in/dan-roth-8667361/"
-- name: "Nil Reimers"
-  org: "Cohere"
-  focus: "Dense embeddings, multimodal search"
-  bio: "Created Sentence Transformers and advances dense embeddings and late-interaction models for multilingual and multimodal search."
-  initials: "NR"
-  publish: false
-  profile: ""
-  photo: "/assets/people/nils_reimers_22_415x415.jpg"
-  links:
-    home: "https://www.nils-reimers.de/"
-    scholar: "https://scholar.google.com/citations?user=57GA3A8AAAAJ&hl=en"
-    linkedin: "https://www.linkedin.com/in/reimersnils/"
-- name: "Iryna Gurevych"
-  org: "Technical University of Darmstadt"
-  focus: "Evaluation methodology, multilingual resources"
-  bio: "Leads research on evaluation methodology, multilingual resources, and grounded NLP systems with reproducible benchmarks."
-  initials: "IG"
-  publish: false
-  profile: ""
-  photo: "/assets/people/Iryna-Gurevych_Ruediger-Dunker_2022_1zu1_415x415.png"
-  links:
-    home: "https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp"
-    scholar: "https://scholar.google.com/citations?user=t3A39e8AAAAJ&hl=en"
-    linkedin: "https://www.linkedin.com/in/iryna-gurevych-73a46364/"
-- name: "Scott Wen-Tau Yih"
-  org: "Meta"
-  focus: "Efficient retrieval, multi-hop QA"
-  bio: "Research Scientist at Meta FAIR and affiliate professor at the University of Washington. His work spans NLP, ML, and information retrieval, including DPR and RAG, and he was named an ACL Fellow in 2024."
-  initials: "SY"
-  publish: true
-  profile: ""
-  photo: "/assets/people/Scott%20Yih_FB%20Small.jpg"
-  links:
-    home: "https://scottyih.org/"
-    scholar: "https://scholar.google.com/citations?hl=en&user=8rDNIMsAAAAJ"
-    linkedin: "https://www.linkedin.com/in/scottyih/"
+  links: { home: "https://www.cis.upenn.edu/~danroth/" }
 - name: "Sujith Ravi"
-  org: "GVP, Oracle AI"
-  focus: "Enterprise GenAI, agentic systems, and reliable deployment."
-  bio: "Group Vice President of GenAI at Oracle, former founder of SliceX AI and ex-Head of AI at Google AI and Amazon Alexa AI, currently leading frontier models and agentic systems for enterprise reliability, safety, and large‑scale deployment."
-  initials: "SR"
+  group: "panel"
   publish: true
-  profile: "https://www.linkedin.com/in/sujithravi/"
+  org: "Oracle"
+  bio: "Group Vice President, AI Foundations. Brings experience with deployed multimodal models, retrieval, and agents."
   photo: "/assets/people/sujith_ravi.png"
-  links:
-    home: ""
-    scholar: "https://scholar.google.com/citations?user=sM-dHicAAAAJ&hl=en&oi=ao"
-    linkedin: "https://www.linkedin.com/in/sujithravi/"
-
-- name: "Vijay Krishnan"
-  org: "Founder and CTO, Turing"
-  focus: "Reasoning, coding, multimodality, and agentic AI systems."
-  bio: "Founder and CTO of Turing, where he leads technical strategy for frontier AI systems across reasoning, coding, multimodality, and agentic workflows. His work focuses on scalable human-AI systems that advance practical and reliable intelligence."
-  initials: "VK"
+  links: { home: "https://blogs.oracle.com/authors/sujithravi/", linkedin: "https://www.linkedin.com/in/sujithravi/" }
+- name: "Haon Park"
+  group: "panel"
   publish: true
-  profile: ""
-  photo: "/assets/people/vijay_krishnan.jpeg"
-  links:
-    home: "https://www.turing.com/"
-    scholar: ""
-    linkedin: "https://www.linkedin.com/in/vijay0/"
-
-- name: "Kenneth Marino"
-  org: "University of Utah / Ex-DeepMind"
-  focus: "Embodied agents, multimodal language models, computer use, games, and robotics."
-  bio: "Kenneth Marino is an Assistant Professor at the Kahlert School of Computing at the University of Utah and former Research Scientist at Google DeepMind. His research focuses on integrating multimodal language models into embodied agent problems, including computer use, games, and robotics."
-  initials: "KM"
+  org: "AIM Intelligence"
+  bio: "Co-founder and CTO. Brings an industry perspective on AI red-teaming, guardrails, and agent security."
+  photo: "/assets/people/haon-park.webp"
+  links: { home: "https://www.mwcbarcelona.com/agenda/speakers/17186-haon-park" }
+- name: "Dieter Fox"
+  group: "panel"
   publish: true
-  profile: ""
-  photo: "/assets/people/kenneth_marino.jpg"
-  links:
-    home: "https://kennethmarino.com/"
-    scholar: "https://scholar.google.com/citations?user=6bQxCusAAAAJ&hl=en"
-    linkedin: "https://www.linkedin.com/in/kenneth-marino-75ab7a82"
-
-- name: "Ming-Hsuan Yang"
-  org: "UC Merced / DeepMind"
-  focus: "Computer vision, pattern recognition, AI, robotics, and machine learning."
-  bio: "Ming-Hsuan Yang is a Professor in Electrical Engineering and Computer Science at the University of California, Merced. His research interests include computer vision, pattern recognition, artificial intelligence, robotics, and machine learning."
-  initials: "MY"
+  org: "University of Washington / Ai2"
+  bio: "Works on probabilistic perception, state estimation, and robotics foundation models, including how robots reason and act under uncertain observations."
+  photo: "/assets/people/dieter-fox.webp"
+  links: { home: "https://www.cs.washington.edu/people/faculty/dieter-fox/" }
+- name: "Christopher Clark"
+  group: "panel"
   publish: true
-  profile: ""
-  photo: "/assets/people/ming_hsuan_yang.jpg"
-  links:
-    home: "https://faculty.ucmerced.edu/mhyang/"
-    scholar: "https://scholar.google.com/citations?user=p9-ohHsAAAAJ&hl=en"
-    linkedin: "https://www.linkedin.com/in/minghsuanyang"
-
-- type: "panel"
-  name: "More to be announced"
-  org: "Leaders from Industry & Academia"
-  focus: ""
-  publish: false
-
-- type: "panel"
-  name: "Panel"
-  org: "From Understanding to Action: Building the next AI frontier with Multimodal Agents, World Models, and Real-world Intelligence"
-  focus: "Diverse perspectives across industry and academia."
-  publish: true
+  org: "Ai2"
+  bio: "Senior Research Scientist leading Ai2's open-ecosystem multimodal team, which works on open vision-language models and visual grounding."
+  photo: "/assets/people/christopher-clark.webp"
+  links: { home: "https://chrisc36.github.io/" }

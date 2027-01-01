@@ -1,0 +1,69 @@
+---
+layout: default
+title: "GRAIL-V 2027"
+seo_title: "GRAIL-V 2027 | CVPR Workshop on Visual Agents & Retrieval"
+description: "GRAIL-V 2027 is a CVPR 2027 workshop in Seattle on grounded retrieval, multimodal memory, and agentic reasoning for vision-language systems."
+---
+{% assign s = site.data.site %}
+{% assign live = site.data.speakers | where: "publish", true %}
+{% assign talks = live | where: "group", "talk" %}
+{% assign panel = live | where: "group", "panel" %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1><span>{{ s.name }} {{ s.year }}</span> {{ s.theme }}</h1>
+      <p class="full-name">{{ s.full_name }}</p>
+      <p class="hero-lead">{{ s.hero.lead }}</p>
+      <div class="actions">
+        <a class="btn light" href="{{ '/cfp/' | relative_url }}">Call for papers</a>
+        <a class="btn glass" href="{{ '/speakers/' | relative_url }}">Meet the speakers</a>
+      </div>
+      <p class="facts"><span>{{ s.event.when }}</span><span>{{ s.event.where }}</span><span>{{ s.event.format }}</span></p>
+    </div>
+    <a class="cvpr" href="{{ s.conference_url }}"><img src="{{ '/assets/2027/cvpr-2027-logo.svg' | relative_url }}" alt="CVPR, June 20-24, 2027, Seattle, WA" width="260" height="128" /></a>
+  </div>
+</section>
+
+<section class="wrap overview">
+  <div class="prose">
+    <h2>About the workshop</h2>
+    <p>GRAIL-V 2027 is the second edition of the workshop, following <a href="{{ '/2026/' | relative_url }}">GRAIL-V 2026</a>. This year's theme, <em>{{ s.theme }}</em>, reflects a change in how vision-language models are used. They are no longer asked only to describe what they see. They now work as agents that search documents, follow long videos, and operate software for people.</p>
+    <p>This change makes the problem harder. A model answering a question about a single image usually has what it needs in front of it. An agent often does not. The detail it needs may be on another page, the screen may have changed since it last looked, or something it stored in memory may no longer be true. As a result, an agent can understand every image correctly and still take the wrong action.</p>
+    <p>Reliable action therefore depends on how an agent deals with what it does not know. It has to decide when another look or search is worth the cost, what to keep in memory and when to revise it, and how to catch a mistake before it affects the next step. Better models will help, but so will the retrieval, memory, and verification built around them. How much each contributes is still an open question.</p>
+    <p>Computer vision, information retrieval, NLP, HCI, and agentic AI each hold part of the answer. GRAIL-V brings these communities together in Seattle for invited talks, an industry panel, contributed papers, and posters. We welcome <a href="{{ '/cfp/' | relative_url }}">archival and non-archival papers</a>, and are preparing a <a href="{{ '/challenge/' | relative_url }}">challenge</a> on visual reasoning and verification.</p>
+  </div>
+  <div class="sidebar">
+    <h2>Important dates</h2>
+    {% include 2027/dates.html %}
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    {% include 2027/topics.html %}
+  </div>
+</section>
+
+<section class="wrap block">
+  <div class="row-head"><h2>Invited speakers</h2><a href="{{ '/speakers/' | relative_url }}">About the speakers</a></div>
+  {% include 2027/people.html people=talks compact=true %}
+</section>
+
+<section class="wrap block">
+  <h2>Industry panel</h2>
+  {% include 2027/people.html people=panel compact=true %}
+</section>
+
+<section class="wrap block">
+  <div class="row-head"><h2>Organizers</h2><a href="{{ '/organizers/' | relative_url }}">About the team</a></div>
+  {% include 2027/people.html people=site.data.organizers compact=true %}
+</section>
+
+<section class="wrap block">
+  <h2>Sponsor</h2>
+  <div class="sponsors">
+    {% for s in site.data.sponsors %}
+      <a href="{{ s.href }}"><img src="{{ s.logo | relative_url }}" alt="{{ s.name }}" /></a>
+    {% endfor %}
+  </div>
+</section>

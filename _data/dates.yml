@@ -1,25 +1,17 @@
-- date: "Jan 6, 2026"
-  title: "Call for Papers posted"
-  description: "CFP opens with submission details and topics."
-  internal: true
-- date: "Mar 8, 2026"
-  old_date: "Mar 7, 2026"
-  title: "CVPR 2026 workshop submission deadline"
-  description: "Extended deadline. OpenReview submission closes at 23:59 AoE."
-- date: "Mar 20-22, 2026"
-  title: "Author response (optional)"
-  description: "Lightweight rebuttal window to clarify factual issues."
-  internal: true
-- date: "Mar 18, 2026"
-  title: "Notification to authors"
-  description: "Decisions released via OpenReview."
-- date: "Apr 5, 2026"
-  title: "Camera-ready due"
-  description: "Final versions for CVPR workshop proceedings."
-- date: "Apr 18, 2026"
-  title: "Final program due"
-  description: "Schedule and speaker lineup finalized."
-  internal: true
-- date: "Jun 3, 2026 · 7:30 AM"
-  title: "Workshop day in Room 506, Denver"
-  description: "Confirmed half-day program with invited talks, paper presentations, posters, and an industry panel."
+# status: "tentative" shows a label. Camera-ready and metadata dates are set by CVPR.
+# All deadlines are 11:59 PM Anywhere on Earth.
+- title: "Paper submission"
+  date: "March 1, 2027"
+  deadline: "2027-03-01T23:59:59-12:00"
+  status: "tentative"
+  key: true
+- title: "Author notification"
+  date: "March 20, 2027"
+  status: "tentative"
+- title: "Author metadata due"
+  date: "March 29, 2027"
+- title: "Camera-ready due"
+  date: "April 23, 2027"
+- title: "Workshop day"
+  date: "June 20 or 21, 2027"
+  key: true

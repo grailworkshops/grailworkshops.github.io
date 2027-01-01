@@ -1,0 +1,11 @@
+{% assign dates = include.dates | default: site.data.dates %}
+<dl class="dates">
+  {% for d in dates %}
+    <div{% if d.key %} class="key"{% endif %}>
+      <dt>{{ d.title }}</dt>
+      <dd>{{ d.date }}{% if d.status == "tentative" %} <span class="tentative">Tentative</span>{% endif %}
+        {% if d.deadline %}<span class="left" data-deadline="{{ d.deadline }}"></span>{% endif %}</dd>
+    </div>
+  {% endfor %}
+</dl>
+<p class="fine">Deadlines are 11:59 PM Anywhere on Earth (UTC−12).</p>

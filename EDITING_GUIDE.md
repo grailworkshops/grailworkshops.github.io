@@ -2,15 +2,16 @@
 
 This website is meant for workshop audiences (authors + attendees), not the CVPR workshop review committee. Keep pages lightweight, scannable, and action-oriented.
 
+The files below are for the current edition (2027). The 2026 archive keeps its own copies in `_data/y2026/` and should not change.
+
 ## Where to edit content (non-HTML)
 - Key workshop messaging: `_data/site.yml`
 - Navigation items: `_data/navigation.yml`
-- About section: `_data/about.yml`
 - Topics list: `_data/topics.yml`
 - Important dates: `_data/dates.yml`
 - Speakers (and their links/photos): `_data/speakers.yml`
 - Program schedule: `_data/program.yml`
-- Submission (CFP) details: `_data/submission.yml`
+- Submission (CFP) details: `cfp.html`
 - Organizers (and their links/photos): `_data/organizers.yml`
 - FAQ: `_data/faq.yml`
 

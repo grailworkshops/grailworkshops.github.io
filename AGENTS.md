@@ -11,11 +11,11 @@ This repository is a **Jekyll + GitHub Pages** website for the GRAIL workshop se
 ## Project Structure & Module Organization
 
 - `_data/`: Primary content sources (YAML). Example: `_data/site.yml`, `_data/speakers.yml`, `_data/organizers.yml`.
-- `_includes/`: Reusable Liquid/HTML components. Section partials live in `_includes/sections/`.
+- `_includes/`: Reusable Liquid/HTML components. Current partials live in `_includes/2027/`; the frozen archive uses `_includes/2026/`.
 - `_layouts/`: Page layout templates (main layout: `_layouts/default.html`).
 - `assets/`: Static assets (CSS in `assets/css/`, JS in `assets/js/`, images in `assets/` and `assets/people/`).
-- `*.md`: Top-level pages (`index.md`, `cfp.md`, `program.md`, `speakers.md`, `faq.md`, `venue.md`, `updates.md`).
-- `search.json`: Jekyll-generated search index consumed by the site search modal.
+- `*.html`: Top-level pages for the current edition. `2026/` holds the archived 2026 pages.
+- `zz-search.json`: Jekyll-generated search index consumed by the site search modal.
 
 ## Build, Test, and Development Commands
 
