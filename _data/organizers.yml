@@ -17,7 +17,7 @@
   org: "AIM Intelligence"
   bio: "Principal Researcher leading safety and reliability evaluation of language and multimodal models, including ambiguous visual queries and adversarial robustness. Led Judgement Day, a multimodal red-teaming competition with Korea AISI that drew over 470 participants."
   photo: "/assets/people/dasol-choi.webp"
-  links: { home: "https://dasol-choi.github.io/" }
+  links: { home: "https://dasol-choi.github.io/", scholar: "https://scholar.google.com/citations?user=WaszvUgAAAAJ", linkedin: "https://www.linkedin.com/in/dasol-choi-570797261/" }
 - name: "Chen Chen"
   org: "University of Central Florida"
   bio: "Associate Professor working on video understanding and multimodal learning, including temporal grounding and agentic methods for video. Organized five editions of the Federated Learning for Computer Vision workshop at CVPR."
