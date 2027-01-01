@@ -12,13 +12,12 @@ description: "GRAIL-V 2027 is a CVPR 2027 workshop in Seattle on grounded retrie
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1><span>{{ s.name }} {{ s.year }}</span> {{ s.theme }}</h1>
-      <p class="full-name">{{ s.full_name }}</p>
-      <p class="hero-lead">{{ s.hero.lead }}</p>
+      <p class="full-name">{{ s.full_name }} <span>@ {{ s.edition }}</span></p>
       <div class="actions">
         <a class="btn light" href="{{ '/cfp/' | relative_url }}">Call for papers</a>
         <a class="btn glass" href="{{ '/speakers/' | relative_url }}">Meet the speakers</a>
       </div>
-      <p class="facts"><span>{{ s.event.when }}</span><span>{{ s.event.where }}</span><span>{{ s.event.format }}</span></p>
+      <p class="facts"><span>{{ s.event.when }}</span><span>{{ s.event.where }}</span></p>
     </div>
     <a class="cvpr" href="{{ s.conference_url }}"><img src="{{ '/assets/2027/cvpr-2027-logo.svg' | relative_url }}" alt="CVPR, June 20-24, 2027, Seattle, WA" width="260" height="128" /></a>
   </div>
@@ -57,13 +56,4 @@ description: "GRAIL-V 2027 is a CVPR 2027 workshop in Seattle on grounded retrie
 <section class="wrap block">
   <div class="row-head"><h2>Organizers</h2><a href="{{ '/organizers/' | relative_url }}">About the team</a></div>
   {% include 2027/people.html people=site.data.organizers compact=true %}
-</section>
-
-<section class="wrap block">
-  <h2>Sponsor</h2>
-  <div class="sponsors">
-    {% for s in site.data.sponsors %}
-      <a href="{{ s.href }}"><img src="{{ s.logo | relative_url }}" alt="{{ s.name }}" /></a>
-    {% endfor %}
-  </div>
 </section>

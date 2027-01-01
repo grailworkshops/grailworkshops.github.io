@@ -10,8 +10,8 @@ Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ C
 - **2026 is a frozen archive** at `/2026/`: pages in `2026/`, data in `_data/y2026/`, templates in `_includes/2026/`, `_layouts/archive-2026.html`, styles in `assets/css/styles-2026.css`. Do not redesign it. Sections below describe the 2026 edition; prefix their paths accordingly.
 - The year dropdown in the header reads `_data/editions.yml`.
 - `/papers/`, `/venue/`, and `/updates/` redirect to their 2026 pages. Replace a redirect when 2027 has its own page.
-- 2027 content comes from the workshop proposal. Organizers chose to list all proposed speakers, including Deva Ramanan, Dieter Fox, and Christopher Clark, whom the proposal marks as tentative.
-- Set `openreview_url` in `_data/site.yml` to turn on the Submit button. Update `event.start`, `event.end`, and `event.when` once CVPR assigns the day.
+- 2027 content comes from the workshop proposal. All listed speakers and panelists are confirmed, including Deva Ramanan, Dieter Fox, and Christopher Clark, whom the proposal marked as tentative.
+- Set `openreview_url` in `_data/site.yml` to turn on the Submit button. Once CVPR assigns the day, follow the comment above `event` in `_data/site.yml`.
 - The hero photo is public domain (Wikimedia Commons, "Downtown seattle from Kerry Park.JPG"), so it needs no credit.
 
 ## Current State (2026 edition)

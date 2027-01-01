@@ -1,5 +1,6 @@
 # status: "tentative" shows a label. Camera-ready and metadata dates are set by CVPR.
 # All deadlines are 11:59 PM Anywhere on Earth.
+# When a deadline moves, change both date (shown) and deadline (drives "days left").
 - title: "Paper submission"
   date: "March 1, 2027"
   deadline: "2027-03-01T23:59:59-12:00"

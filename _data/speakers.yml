@@ -6,7 +6,7 @@
   org: "University of Texas at Austin"
   bio: "Egocentric perception and long-video understanding, including how visual experience and memory support reasoning and embodied interaction."
   photo: "/assets/people/kristen.jpg"
-  links: { home: "https://www.cs.utexas.edu/~grauman/" }
+  links: { home: "https://www.cs.utexas.edu/~grauman/", scholar: "https://scholar.google.com/citations?user=Jp6Mz1sAAAAJ" }
 - name: "Deva Ramanan"
   group: "talk"
   publish: true
@@ -34,14 +34,14 @@
   org: "University of Pennsylvania"
   bio: "Machine learning, knowledge representation, and reasoning, including how retrieved information supports grounded decisions and verification."
   photo: "/assets/people/dan_roth.jpg"
-  links: { home: "https://www.cis.upenn.edu/~danroth/" }
+  links: { home: "https://www.cis.upenn.edu/~danroth/", scholar: "https://scholar.google.com/citations?user=E-bpPWgAAAAJ", linkedin: "https://www.linkedin.com/in/dan-roth-8667361/" }
 - name: "Sujith Ravi"
   group: "panel"
   publish: true
   org: "Oracle"
   bio: "Group Vice President, AI Foundations. Brings experience with deployed multimodal models, retrieval, and agents."
-  photo: "/assets/people/sujith_ravi.png"
-  links: { home: "https://blogs.oracle.com/authors/sujithravi/", linkedin: "https://www.linkedin.com/in/sujithravi/" }
+  photo: "/assets/people/sujith-ravi.webp"
+  links: { home: "https://blogs.oracle.com/authors/sujithravi/", scholar: "https://scholar.google.com/citations?user=sM-dHicAAAAJ", linkedin: "https://www.linkedin.com/in/sujithravi/" }
 - name: "Haon Park"
   group: "panel"
   publish: true

@@ -10,11 +10,9 @@ conference_url: "https://cvpr.thecvf.com/Conferences/2027"
 # Leave blank until the OpenReview group is live; the Submit button then turns on by itself.
 openreview_url: ""
 event:
-  # Exact day is not assigned yet. Update both values once CVPR confirms it.
+  # Exact day is not assigned yet. Once CVPR confirms it, update start, end, and when here,
+  # "Workshop day" in dates.yml, and the day-and-room answer in faq.yml.
   start: "2027-06-20"
   end: "2027-06-21"
   when: "June 20 or 21, 2027"
-  format: "Half-day, in person"
   where: "Seattle, WA"
-hero:
-  lead: "A CVPR 2027 workshop on how visual agents find information, remember it, and decide what to do next."

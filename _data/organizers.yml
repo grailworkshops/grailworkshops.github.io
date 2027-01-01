@@ -6,7 +6,7 @@
 - name: "Amit Agarwal"
   org: "Oracle AI"
   bio: "Senior Principal Applied Scientist leading research on retrieval, multimodal intelligence, agents, memory, and evaluation. Lead organizer of GRAIL-V 2026, SURGeLLM at ACL 2026, and DocInsights at EMNLP 2026, and coauthor of AccessEval (EMNLP 2025 Social Impact Award)."
-  photo: "/assets/people/amit.jpg"
+  photo: "/assets/people/amit-agarwal.webp"
   links: { home: "https://iamamitagarwal.github.io/", scholar: "https://scholar.google.com/citations?user=Mc9RC6QAAAAJ", linkedin: "https://www.linkedin.com/in/amitagarwal6/" }
 - name: "Sharon Li"
   org: "University of Wisconsin-Madison"

@@ -2,7 +2,7 @@
 layout: default
 title: "Call for Papers"
 seo_title: "Call for Papers | GRAIL-V 2027 Workshop at CVPR"
-description: "Submit to GRAIL-V 2027 at CVPR: visual retrieval and reasoning, multimodal memory, and planning and action for agents. Tentative deadline March 1, 2027."
+description: "Submit to GRAIL-V 2027 at CVPR: visual retrieval and reasoning, multimodal memory, and planning and action for agents. See tracks, format, and dates."
 lead: "We welcome methods, theory, datasets, benchmarks, analyses, and negative results."
 permalink: /cfp/
 ---
@@ -17,7 +17,7 @@ permalink: /cfp/
     <p><strong>Challenge reports.</strong> Original reports from the <a href="{{ '/challenge/' | relative_url }}">GRAIL-V challenge</a> are reviewed in the archival track. Challenge rankings do not affect acceptance.</p>
 
     <h2>How to submit</h2>
-    {% if site.data.site.openreview_url != "" %}
+    {% if site.data.site.openreview_url and site.data.site.openreview_url != "" %}
       <p><a class="btn navy" href="{{ site.data.site.openreview_url }}">Submit on OpenReview</a></p>
     {% else %}
       <p>Submissions will be handled on OpenReview. The link will appear here when submissions open.</p>

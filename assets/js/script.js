@@ -411,8 +411,9 @@ if (yearMenu) {
     }
   });
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') {
+    if (event.key === 'Escape' && yearMenu.open) {
       yearMenu.open = false;
+      yearMenu.querySelector('summary').focus();
     }
   });
 }

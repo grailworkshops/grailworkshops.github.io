@@ -13,6 +13,7 @@ exclude:
   - AGENTS.md
   - PROJECT_MEMORY.md
   - EDITING_GUIDE.md
+  - assets/people/README.md
   - Gemfile
   - Gemfile.lock
   - vendor
