@@ -12,6 +12,7 @@ The files below are for the current edition (2027). The 2026 archive keeps its o
 - Challenge — `challenge.html` and the short notice in `index.html`. Keep `_data/challenge_dates.yml` empty until teams can see verified results before submitting archival reports.
 - Speakers and panelists — `_data/speakers.yml`. Use `role` for the professional title and `org` for the affiliation. Both appear on Home, Speakers and Program.
 - Program schedule: `_data/program.yml`
+- Footer sponsors — add one entry per sponsor in `_data/sponsors.yml` with `name`, `href` and `logo`. The heading follows the count, and an empty list hides the section.
 - Submission (CFP) details: `cfp.html`
 - Organizers (and their links/photos): `_data/organizers.yml`
 - FAQ: `_data/faq.yml`

@@ -4,12 +4,15 @@
       <strong>{{ site.data.site.name }} {{ site.data.site.year }}</strong>
       <p>Contact: <a href="mailto:{{ site.data.site.contact_email }}">{{ site.data.site.contact_email }}</a></p>
     </div>
-    <div>
-      <strong>Sponsor</strong>
-      {% for s in site.data.sponsors %}
-        <a class="sponsor" href="{{ s.href }}"><img src="{{ s.logo | relative_url }}" alt="{{ s.name }}" width="150" height="20" /></a>
-      {% endfor %}
-    </div>
+    {% assign sponsor_count = site.data.sponsors | size %}
+    {% if sponsor_count > 0 %}
+      <div>
+        <strong>{% if sponsor_count == 1 %}Sponsor{% else %}Sponsors{% endif %}</strong>
+        {% for s in site.data.sponsors %}
+          <a class="sponsor" href="{{ s.href }}"><img src="{{ s.logo | relative_url }}" alt="{{ s.name }}" width="150" height="20" /></a>
+        {% endfor %}
+      </div>
+    {% endif %}
     <div>
       <strong>Resources</strong>
       <p>
