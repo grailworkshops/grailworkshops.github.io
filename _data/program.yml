@@ -1,9 +1,8 @@
-# Tentative half-day outline. Speaker order and talk titles are pending.
-- { time: "7:30–7:40 AM", title: "Welcome and opening remarks" }
-- { time: "7:40–8:55 AM", title: "Invited talks", type: "talk", note: "Three talks, with time for questions.", href: "#lineup" }
+# Tentative Seattle times. Keep the speaker lineup separate until the order is set.
+- { time: "7:30–7:40 AM", title: "Welcome" }
+- { time: "7:40–8:55 AM", title: "Invited talks", type: "talk", href: "#lineup" }
 - { time: "8:55–9:10 AM", title: "Coffee break", type: "break" }
-- { time: "9:10–10:00 AM", title: "Invited talks", type: "talk", note: "Two talks, with time for questions.", href: "#lineup" }
-- { time: "10:00–11:00 AM", title: "Coffee and poster session", type: "break" }
-- { time: "11:00–11:15 AM", title: "Contributed papers" }
-- { time: "11:15 AM–12:15 PM", title: "Industry panel", type: "panel", note: "Audience questions through Slido and in person.", href: "#panelists" }
-- { time: "12:15–12:30 PM", title: "Awards and closing" }
+- { time: "9:10–10:00 AM", title: "Invited talks", type: "talk", href: "#lineup" }
+- { time: "10:00–11:00 AM", title: "Posters and coffee", type: "break" }
+- { time: "11:00 AM–12:20 PM", title: "Invited talks", type: "talk", href: "#lineup" }
+- { time: "12:20–12:30 PM", title: "Awards and closing" }

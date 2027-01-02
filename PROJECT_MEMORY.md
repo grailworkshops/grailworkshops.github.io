@@ -17,8 +17,8 @@ Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ C
 ## 2027 site review
 
 - The invited speakers follow the paper deadline on Home. Keep professional titles and affiliations in `_data/speakers.yml` for Home, Speakers and Program. Use Oracle AI for Sujith Ravi and Oracle AI / University of Pennsylvania for Dan Roth.
-- Challenge details and dates are pending. Show “To be announced soon” until the organizers confirm them. Update requests open a draft email to the organizing team.
-- The tentative program groups five talks into two sessions. Assign speakers and add talk titles only once the order is known. Portraits link to profiles, and organizer bios expand on demand.
+- Publish challenge dates only after allowing time for final entries, verification and results before archival reports. Show “To be announced soon” until the organizers confirm them. Update requests open a draft email to the organizing team.
+- The tentative 7:30 AM–12:30 PM Pacific program follows the 2026 local-time window. Keep duration labels and scheduling logistics off the public page. Leave talk counts and Q&A allocations open. The final invited block runs from 11:00 AM to 12:20 PM, followed by ten minutes for awards and closing. The industry panel lineup is listed separately, with timing pending.
 
 ## Current State (2026 edition)
 
@@ -107,4 +107,4 @@ Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ C
 - Untracked files remain in `assets/people/` and repo root (poster images, CSV exports); avoid committing them unless explicitly requested.
 - Deadline visuals depend on CSS/JS cache busting by GitHub Pages/browser; verify in Safari and Chrome after deadline changes.
 - Keep `PROJECT_MEMORY.md` updated when deadlines, visible speakers, committee members, or deployment/SEO behavior changes.
-- 2027 content comes from the workshop proposal: topics in `_data/topics.yml`, challenge timeline in `_data/challenge_dates.yml`. Budget, room, and reviewer-recruitment plans are internal and stay off the site. Oracle is the 2027 sponsor (`_data/sponsors.yml`).
+- 2027 content comes from the workshop proposal: topics in `_data/topics.yml` focus on how changing visual evidence affects decisions. The challenge timeline is unpublished. Budget, room, and reviewer-recruitment plans are internal and stay off the site. Oracle is the 2027 sponsor (`_data/sponsors.yml`).

@@ -749,14 +749,8 @@ h3 {
 
 /* ===== Program, challenge, FAQ ===== */
 
-.notice {
-  padding: 14px 20px;
-  background: var(--sky);
-  border-radius: var(--radius);
-}
-
 .schedule {
-  margin: 28px 0;
+  margin: 24px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -770,18 +764,13 @@ h3 {
   border-bottom: 1px solid var(--line);
 }
 
-.schedule h2 {
-  font-size: 1.15rem;
-  letter-spacing: 0;
-}
-
 .schedule .time {
   color: var(--muted);
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
-.schedule h2 a {
+.schedule h3 a {
   color: inherit;
 }
 
@@ -790,22 +779,9 @@ h3 {
   background: var(--mist);
 }
 
-.schedule .break h2 {
+.schedule .break h3 {
   color: var(--muted);
   font-weight: 500;
-}
-
-.schedule .panel {
-  background: var(--blue);
-  color: #dbe8f4;
-}
-
-.schedule .panel h2 {
-  color: #fff;
-}
-
-.schedule .panel .time {
-  color: var(--aqua);
 }
 
 .faq details {
