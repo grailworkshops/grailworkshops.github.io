@@ -17,7 +17,7 @@ Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ C
 ## 2027 site review
 
 - The invited speakers follow the paper deadline on Home. Keep professional titles and affiliations in `_data/speakers.yml` for Home, Speakers and Program. Use Oracle AI for Sujith Ravi and Oracle AI / University of Pennsylvania for Dan Roth.
-- Publish challenge dates only after allowing time for final entries, verification and results before archival reports. Show “To be announced soon” until the organizers confirm them. Update requests open a draft email to the organizing team.
+- Publish challenge dates only after allowing time for final entries, verification and results before archival reports. Show “To be announced. Details coming soon.” until the organizers confirm them. Update requests open a draft email to the organizing team.
 - The tentative 7:30 AM–12:30 PM Pacific program follows the 2026 local-time window. Keep duration labels and scheduling logistics off the public page. Leave talk counts and Q&A allocations open. The final invited block runs from 11:00 AM to 12:20 PM, followed by ten minutes for awards and closing. The industry panel lineup is listed separately, with timing pending.
 
 ## Current State (2026 edition)
