@@ -1,10 +1,13 @@
-<h2>Topics of interest</h2>
-<p class="intro">Topics include, but are not limited to:</p>
+<h2>Research topics</h2>
 <div class="topics">
-  {% for a in site.data.topics %}
+  {% for topic in site.data.topics %}
     <div>
-      <h3>{{ a.title }}</h3>
-      <ul>{% for i in a.items %}<li>{{ i }}</li>{% endfor %}</ul>
+      <h3>{{ topic.title }}</h3>
+      {% if include.brief %}
+        <p>{{ topic.question }}</p>
+      {% else %}
+        <ul>{% for item in topic.items %}<li>{{ item }}</li>{% endfor %}</ul>
+      {% endif %}
     </div>
   {% endfor %}
 </div>

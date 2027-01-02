@@ -7,15 +7,30 @@ lead: "A half-day workshop in Seattle."
 permalink: /program/
 ---
 <section class="wrap block">
-  <p class="notice"><strong>Tentative schedule.</strong> All times are Pacific. CVPR will set the final day ({{ site.data.site.event.when }}), room, and times.</p>
+  <p class="notice"><strong>Tentative schedule.</strong> All times are Pacific. We’ll meet on {{ site.data.site.event.when }}. CVPR will confirm the day, room and times.</p>
   <ol class="schedule">
     {% for i in site.data.program %}
-      <li{% if i.type %} class="{{ i.type }}"{% endif %}><span class="time">{{ i.time }}</span><div><h2>{{ i.title }}</h2>{% if i.note %}<p>{{ i.note }}</p>{% endif %}</div></li>
+      <li{% if i.type %} class="{{ i.type }}"{% endif %}>
+        <span class="time">{{ i.time }}</span>
+        <div>
+          <h2>{% if i.href %}<a href="{{ i.href }}">{{ i.title }}</a>{% else %}{{ i.title }}{% endif %}</h2>
+          {% if i.note %}<p>{{ i.note }}</p>{% endif %}
+        </div>
+      </li>
     {% endfor %}
   </ol>
-  <div class="prose">
-    <p>Invited speakers will talk about open problems in visual understanding, memory, and agentic reasoning, and how their labs are approaching them. Each talk includes time for questions.</p>
-    <p>The panel will discuss what it takes to use visual agents in practice, including how systems communicate uncertainty, accept corrections, and keep people involved when a decision matters.</p>
-    <p>Looking for last year? See the <a href="{{ '/2026/program/' | relative_url }}">2026 program and slides</a>.</p>
-  </div>
+  <p class="fine">Talk titles and speaker order will be announced closer to the workshop.</p>
+</section>
+{% assign live = site.data.speakers | where: "publish", true %}
+{% assign talks = live | where: "group", "talk" %}
+{% assign panel = live | where: "group", "panel" %}
+<section class="wrap block compact" id="lineup">
+  <h2>Invited speakers</h2>
+  {% include 2027/people.html people=talks compact=true directory="/speakers/" %}
+</section>
+<section class="wrap block compact" id="panelists">
+  <h2>Industry panel</h2>
+  <p class="intro">How can people tell when an agent is unsure and step in before it makes a mistake?</p>
+  {% include 2027/people.html people=panel compact=true directory="/speakers/" %}
+  <p>Explore the <a href="{{ '/2026/program/' | relative_url }}">2026 talks and slides</a>.</p>
 </section>

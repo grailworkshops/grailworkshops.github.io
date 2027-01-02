@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ CVPR 2026`. The site is audience-first: authors, students, attendees, and sponsors, not workshop reviewers.
+Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ CVPR 2027`. The site is audience-first: authors, students, attendees, and sponsors, not workshop reviewers.
 
 ## Two Editions (since January 2027)
 
@@ -13,6 +13,12 @@ Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ C
 - 2027 content comes from the workshop proposal. All listed speakers and panelists are confirmed, including Deva Ramanan, Dieter Fox, and Christopher Clark, whom the proposal marked as tentative.
 - Set `openreview_url` in `_data/site.yml` to turn on the Submit button. Once CVPR assigns the day, follow the comment above `event` in `_data/site.yml`.
 - The hero photo is public domain (Wikimedia Commons, "Downtown seattle from Kerry Park.JPG"), so it needs no credit.
+
+## 2027 site review
+
+- The homepage uses a silent CSS loop about a changed airport gate. Short research questions link to the full CFP. The paper deadline appears on both pages and links directly from search.
+- Challenge details and dates are pending. Show “To be announced soon” until the organizers confirm them. Update requests open a draft email to the organizing team.
+- The tentative program groups five talks into two sessions. Assign speakers and add talk titles only once the order is known. Portraits link to profiles, and organizer bios expand on demand.
 
 ## Current State (2026 edition)
 

@@ -1,0 +1,164 @@
+/* A boarding pass and a split-flap sign share one loop. The base frame is the outcome. */
+.flight {
+  container-type: inline-size;
+  --loop: 10s;
+  background: linear-gradient(115deg, #123a72, #096479);
+  padding: 5% 6% 0;
+  border-radius: 18px;
+  color: white;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+
+.ticket, .board > div {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1.8fr 0.54fr;
+}
+
+.ticket {
+  grid-template-columns: 1.65fr 1fr 0.7fr;
+  background: white;
+  color: var(--navy);
+  border-radius: 2cqw;
+  font-size: 4cqw;
+  padding: 0 4%;
+  box-shadow: 0 1.6cqw 3cqw #051d3833;
+}
+
+.ticket > div {
+  padding-block: 3cqw;
+}
+
+.ticket > div:last-child {
+  text-align: center;
+  border-left: 1.5px dashed #adc5d6;
+}
+
+.ticket div > span {
+  display: block;
+  font-size: max(12px, 2.9cqw);
+  color: var(--muted);
+}
+
+.ticket strong {
+  font-size: 4.7cqw;
+}
+
+.flight-path {
+  display: inline-block;
+  color: var(--teal);
+  font-family: system-ui, sans-serif;
+  font-weight: 400;
+}
+
+.board {
+  margin-top: 4cqw;
+  background: #071b33;
+  border-radius: 2cqw;
+  font-size: max(12px, 3.9cqw);
+  overflow: hidden;
+}
+
+.board > div {
+  padding: 2cqw 4%;
+  border-top: 1px solid #ffffff21;
+  color: #b9cada;
+}
+
+.board .departures {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  font-size: 3.6cqw;
+  border: 0;
+}
+
+.departures span {
+  color: var(--aqua);
+}
+
+.board > div > :last-child {
+  text-align: right;
+}
+
+.board .match {
+  position: relative;
+  background: #0d596a;
+  color: white;
+}
+
+.flip, .flight-caption {
+  display: grid;
+  perspective: 200px;
+  color: #ffe69b;
+}
+
+.flip span, .flight-caption span {
+  grid-area: 1 / 1;
+  backface-visibility: hidden;
+}
+
+.flip span:first-child, .flight-caption span:not(:last-child) {
+  opacity: 0;
+}
+
+.flight-caption {
+  padding: 3cqw 0;
+  color: white;
+  font-size: max(13px, 3.5cqw);
+  font-weight: 600;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .board .match::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent 65%, #8fdcea44 98%, #8fdcea);
+    animation: scan var(--loop) linear infinite;
+  }
+
+  .flight-path { animation: takeoff var(--loop) ease-in-out infinite; }
+  .board .match { animation: locate var(--loop) infinite; }
+  .flip span:first-child { animation: old-gate var(--loop) infinite; }
+  .flip span:last-child { animation: new-gate var(--loop) infinite; }
+  .flight-caption span:first-child { animation: read-pass var(--loop) infinite; }
+  .flight-caption span:nth-child(2) { animation: check-board var(--loop) infinite; }
+  .flight-caption span:last-child { animation: directions var(--loop) infinite; }
+}
+
+@keyframes takeoff {
+  0%, 95%, 100% { transform: translateX(-40%); opacity: 0; }
+  8%, 86% { transform: translateX(0); opacity: 1; }
+  93% { transform: translateX(45%); opacity: 0; }
+}
+@keyframes scan {
+  0%, 30% { transform: translateX(-100%); }
+  54%, 100% { transform: translateX(100%); }
+}
+@keyframes locate {
+  0%, 28%, 98%, 100% { background: transparent; }
+  42%, 91% { background: #0d596a; }
+}
+@keyframes old-gate {
+  0%, 42%, 100% { opacity: 1; transform: rotateX(0); }
+  46%, 96% { opacity: 0; transform: rotateX(-90deg); }
+}
+@keyframes new-gate {
+  0%, 46%, 100% { opacity: 0; transform: rotateX(90deg); }
+  50%, 96% { opacity: 1; transform: rotateX(0); }
+}
+@keyframes read-pass {
+  0%, 26%, 100% { opacity: 1; }
+  30%, 96% { opacity: 0; }
+}
+@keyframes check-board {
+  0%, 30%, 63%, 100% { opacity: 0; }
+  34%, 59% { opacity: 1; }
+}
+@keyframes directions {
+  0%, 63%, 96%, 100% { opacity: 0; }
+  67%, 92% { opacity: 1; }
+}

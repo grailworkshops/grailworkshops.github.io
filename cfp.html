@@ -2,35 +2,38 @@
 layout: default
 title: "Call for Papers"
 seo_title: "Call for Papers | GRAIL-V 2027 Workshop at CVPR"
-description: "Submit to GRAIL-V 2027 at CVPR: visual retrieval and reasoning, multimodal memory, and planning and action for agents. See tracks, format, and dates."
-lead: "We welcome methods, theory, datasets, benchmarks, analyses, and negative results."
+description: "Submit work on visual retrieval, memory, reasoning and action. Find paper tracks, deadlines and submission guidelines for GRAIL-V 2027."
+lead: "We welcome new methods, theory, datasets, benchmarks, analyses and negative results."
 permalink: /cfp/
 ---
+{% include 2027/deadline.html %}
 <section class="wrap overview">
   <div class="prose">
-    <p>GRAIL-V 2027 invites work on how vision-language systems retrieve information, maintain memory, reason, and act. Submissions may study a single capability, a complete system, or the agent harness around a model, meaning the software that controls what it observes, retrieves, and remembers. Work on harnesses should show how these choices affect results on multimodal tasks.</p>
-    <p>We especially encourage submissions from students, early-career researchers, and groups with limited resources.</p>
+    <h2>What to submit</h2>
+    <p>How do vision-language agents find evidence, remember what matters and decide what to do next? We welcome work on <a href="#topics">any of these topics</a>, from a single capability to a complete system.</p>
+    <p>If you study the software around a model, show how your choices affect its performance on multimodal tasks. Discuss data permissions, privacy and known failures where relevant.</p>
+    <p>We especially welcome students, early-career researchers and teams with limited resources.</p>
 
-    <h2>Submission tracks</h2>
-    <p><strong>Archival.</strong> Accepted papers appear in the CVPR 2027 workshop proceedings. Review is double-blind. Papers must use the CVPR template and may be up to eight pages, excluding references and the required LLM Usage Statement. See the <a href="https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines">CVPR 2027 author guidelines</a>.</p>
-    <p><strong>Non-archival.</strong> Accepted papers are presented at the workshop but not included in the proceedings. Format details will be posted when submissions open.</p>
-    <p><strong>Challenge reports.</strong> Original reports from the <a href="{{ '/challenge/' | relative_url }}">GRAIL-V challenge</a> are reviewed in the archival track. Challenge rankings do not affect acceptance.</p>
+    <h2>Choose a track</h2>
+    <h3>Archival</h3>
+    <p>Accepted papers appear in the CVPR 2027 workshop proceedings. Review is double-blind. Use the <a href="https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines">CVPR template and author guidelines</a>. Submit up to eight pages, plus references and the required LLM Usage Statement.</p>
+    <h3>Non-archival</h3>
+    <p>Present your work at the workshop without publishing it in the proceedings. We’ll share the format when submissions open.</p>
 
     <h2>How to submit</h2>
     {% if site.data.site.openreview_url and site.data.site.openreview_url != "" %}
       <p><a class="btn navy" href="{{ site.data.site.openreview_url }}">Submit on OpenReview</a></p>
     {% else %}
-      <p>Submissions will be handled on OpenReview. The link will appear here when submissions open.</p>
+      <p>We’ll post the OpenReview link here when submissions open. <a href="mailto:{{ site.data.site.contact_email }}?subject=GRAIL-V%202027%20submission%20updates&amp;body=Please%20let%20me%20know%20when%20submissions%20open.">Request an email update</a>.</p>
     {% endif %}
-    <p>Where relevant, papers should discuss data permissions, privacy, and known failure cases.</p>
 
-    <h2>Presentation and awards</h2>
-    <p>Accepted papers will be presented as posters, and a few will be selected for short talks. We plan to award cash prizes to the top three papers.</p>
+    <h2>Posters, talks and awards</h2>
+    <p>Authors of accepted papers will present a poster. We’ll select a few papers for short talks and plan to award cash prizes to the top three.</p>
   </div>
-  <div class="sidebar" id="dates">
+  <aside class="sidebar" id="dates" tabindex="-1">
     <h2>Important dates</h2>
     {% include 2027/dates.html %}
-  </div>
+  </aside>
 </section>
 <section class="band" id="topics">
   <div class="wrap">{% include 2027/topics.html %}</div>

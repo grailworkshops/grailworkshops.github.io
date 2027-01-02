@@ -1,13 +1,9 @@
-# Tentative half-day outline, based on the 2026 timings.
-# type: talk | break | panel (optional, controls the color)
-- { time: "7:30 – 7:40", title: "Welcome and opening remarks" }
-- { time: "7:40 – 8:05", title: "Invited talk 1", type: "talk" }
-- { time: "8:05 – 8:30", title: "Invited talk 2", type: "talk" }
-- { time: "8:30 – 8:55", title: "Invited talk 3", type: "talk" }
-- { time: "8:55 – 9:10", title: "Coffee break", type: "break" }
-- { time: "9:10 – 9:35", title: "Invited talk 4", type: "talk" }
-- { time: "9:35 – 10:00", title: "Invited talk 5", type: "talk" }
-- { time: "10:00 – 11:00", title: "Coffee and poster session", type: "break" }
-- { time: "11:00 – 11:15", title: "Contributed papers" }
-- { time: "11:15 – 12:15", title: "Industry panel", type: "panel", note: "Audience questions through Slido and in person." }
-- { time: "12:15 – 12:30", title: "Awards and closing" }
+# Tentative half-day outline. Speaker order and talk titles are pending.
+- { time: "7:30–7:40 AM", title: "Welcome and opening remarks" }
+- { time: "7:40–8:55 AM", title: "Invited talks", type: "talk", note: "Three talks, with time for questions.", href: "#lineup" }
+- { time: "8:55–9:10 AM", title: "Coffee break", type: "break" }
+- { time: "9:10–10:00 AM", title: "Invited talks", type: "talk", note: "Two talks, with time for questions.", href: "#lineup" }
+- { time: "10:00–11:00 AM", title: "Coffee and poster session", type: "break" }
+- { time: "11:00–11:15 AM", title: "Contributed papers" }
+- { time: "11:15 AM–12:15 PM", title: "Industry panel", type: "panel", note: "Audience questions through Slido and in person.", href: "#panelists" }
+- { time: "12:15–12:30 PM", title: "Awards and closing" }

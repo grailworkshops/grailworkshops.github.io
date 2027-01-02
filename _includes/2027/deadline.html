@@ -1,0 +1,9 @@
+{% assign submission = site.data.dates | where_exp: "date", "date.deadline" | first %}
+{% if submission %}
+  <div class="deadline">
+    <div class="wrap">
+      <p><strong>Paper deadline</strong> {{ submission.date }}{% if submission.status == "tentative" %} <span class="tentative">Tentative</span>{% endif %}</p>
+      <a href="{{ '/cfp/#dates' | relative_url }}">All dates</a>
+    </div>
+  </div>
+{% endif %}

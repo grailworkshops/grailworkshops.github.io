@@ -251,8 +251,8 @@ h3 {
   position: relative;
   display: grid;
   align-items: center;
-  min-height: max(min(620px, 78vh), 33vw);
-  padding: 64px 0;
+  min-height: clamp(460px, 36vw, 550px);
+  padding: 48px 0;
   color: #fff;
   background:
     linear-gradient(90deg, rgba(7, 26, 52, 0.94) 0%, rgba(7, 26, 52, 0.8) 44%, rgba(7, 26, 52, 0.12) 80%),
@@ -354,9 +354,14 @@ h3 {
 
 .cvpr {
   flex: none;
-  padding: 12px 14px 14px;
+  padding: 10px 12px;
   background: var(--blue);
   border-radius: var(--radius);
+}
+
+.cvpr img {
+  width: 200px;
+  height: auto;
 }
 
 /* ===== Sections ===== */
@@ -385,6 +390,67 @@ h3 {
 
 .block:last-child {
   padding-bottom: 72px;
+}
+
+.deadline {
+  background: var(--mist);
+  border-bottom: 1px solid var(--line);
+}
+
+.deadline .wrap, .deadline p {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.deadline .wrap {
+  padding-block: 16px;
+  column-gap: 28px;
+}
+
+.deadline .tentative {
+  margin: 0;
+}
+
+.deadline a {
+  font-weight: 600;
+}
+
+.story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 8%;
+  padding-block: 56px;
+  border-bottom: 1px solid var(--line);
+}
+
+.highlights {
+  margin-top: 52px;
+}
+
+.highlights .wrap > p, .announcement {
+  margin-top: 28px;
+}
+
+.highlights .topics p, .archive p {
+  margin-top: 8px;
+}
+
+.announcement {
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+  justify-content: flex-start;
+}
+
+.archive p {
+  margin-bottom: 12px;
+}
+
+.archive a {
+  display: inline-block;
+  margin-right: 22px;
 }
 
 .overview {
@@ -639,30 +705,49 @@ h3 {
   text-decoration: underline;
 }
 
-/* Home page: photo on top, name below */
-.hero ~ .block .people {
-  grid-template-columns: repeat(5, 1fr);
+/* Compact portraits on the homepage and program */
+.compact .people {
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
   gap: 30px 24px;
 }
 
-.hero ~ .block .person {
+@media (min-width: 1021px) {
+  .compact .people:has(> :nth-child(8)) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.compact .person {
   grid-template-columns: 1fr;
   gap: 12px;
 }
 
-.hero ~ .block .person img,
-.hero ~ .block .initials {
+.compact .person img,
+.compact .initials {
   width: 100%;
   height: auto;
   aspect-ratio: 1;
 }
 
-.hero ~ .block .org {
+.compact .org {
   font-size: 0.95rem;
   line-height: 1.4;
 }
 
-/* ===== Sponsors ===== */
+.person-bio {
+  margin-top: 10px;
+}
+
+.person-bio summary {
+  color: var(--teal);
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.person:target h3 {
+  text-decoration: underline var(--aqua) 4px;
+  text-underline-offset: 4px;
+}
 
 /* ===== Program, challenge, FAQ ===== */
 
@@ -680,7 +765,8 @@ h3 {
 
 .schedule li {
   display: grid;
-  grid-template-columns: 170px 1fr;
+  grid-template-columns: 210px 1fr;
+  border-left: 3px solid var(--line);
   gap: 24px;
   padding: 18px 20px;
   border-bottom: 1px solid var(--line);
@@ -697,7 +783,12 @@ h3 {
   font-variant-numeric: tabular-nums;
 }
 
+.schedule h2 a {
+  color: inherit;
+}
+
 .schedule .talk {
+  border-left-color: var(--teal);
   background: var(--mist);
 }
 
@@ -892,8 +983,15 @@ h3 {
   }
 
   .cvpr img {
-    width: 170px;
-    height: auto;
+    width: 130px;
+  }
+
+  .cvpr {
+    padding: 6px 8px;
+  }
+
+  .story {
+    gap: 28px;
   }
 
   .overview {
@@ -913,10 +1011,62 @@ h3 {
 
 @media (max-width: 760px) {
   .hero {
-    padding: 44px 0 190px;
+    min-height: 0;
+    padding: 32px 0;
     background:
-      linear-gradient(180deg, rgba(7, 26, 52, 0.95) 0%, rgba(7, 26, 52, 0.84) 62%, rgba(7, 26, 52, 0.1) 100%),
+      linear-gradient(180deg, rgba(7, 26, 52, 0.95) 0%, rgba(7, 26, 52, 0.76) 55%, rgba(7, 26, 52, 0.16) 100%),
       url("../2027/seattle-hero-small.webp") 54% 100% / cover var(--navy);
+  }
+
+  .story {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 36px;
+  }
+
+  .deadline .wrap {
+    justify-content: space-between;
+    gap: 4px 8px;
+    font-size: 1rem;
+  }
+
+  .deadline p {
+    flex: 1;
+    gap: 4px 6px;
+  }
+
+  .deadline strong {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 9.4vw, 2.6rem);
+    text-wrap: balance;
+  }
+
+  .hero h1 span, .full-name {
+    font-size: 1.08rem;
+  }
+
+  .actions, .facts {
+    gap: 8px 14px;
+    margin-top: 18px;
+  }
+
+  .actions .btn {
+    padding: 10px 14px;
+    font-size: 0.96rem;
+  }
+
+  .facts {
+    font-size: 1rem;
+  }
+
+  .page-head, .overview, .band {
+    padding-block: 32px;
+  }
+
+  .block {
+    padding-top: 36px;
   }
 
   .schedule li {
@@ -924,7 +1074,7 @@ h3 {
     gap: 2px;
   }
 
-  .hero ~ .block .people {
+  .compact .people {
     grid-template-columns: repeat(2, 1fr);
   }
 

@@ -4,62 +4,62 @@
   group: "talk"
   publish: true
   org: "University of Texas at Austin"
-  bio: "Egocentric perception and long-video understanding, including how visual experience and memory support reasoning and embodied interaction."
+  bio: "How people and machines learn from visual experience, including first-person video, memory, and embodied interaction."
   photo: "/assets/people/kristen.jpg"
   links: { home: "https://www.cs.utexas.edu/~grauman/", scholar: "https://scholar.google.com/citations?user=Jp6Mz1sAAAAJ" }
 - name: "Deva Ramanan"
   group: "talk"
   publish: true
   org: "Carnegie Mellon University"
-  bio: "Visual perception and temporal understanding, and the use of scene understanding for reasoning and action."
+  bio: "Visual perception and scene understanding for reasoning and action."
   photo: "/assets/people/deva-ramanan.webp"
   links: { home: "https://www.cs.cmu.edu/~deva/" }
 - name: "Cordelia Schmid"
   group: "talk"
   publish: true
   org: "Inria / Google Research"
-  bio: "Visual recognition and multimodal learning, with expertise in visual representations, retrieval, and video-language understanding."
+  bio: "Visual recognition, multimodal retrieval, and video-language understanding."
   photo: "/assets/people/cordelia-schmid.webp"
   links: { home: "https://cordeliaschmid.github.io/" }
 - name: "Gedas Bertasius"
   group: "talk"
   publish: true
   org: "UNC Chapel Hill"
-  bio: "Multimodal video understanding and behavior-grounded action, including active observation, temporal memory, and self-correcting visual reasoning."
+  bio: "Video understanding, temporal memory, and reasoning about actions."
   photo: "/assets/people/gedas-bertasius.webp"
   links: { home: "https://www.gedasbertasius.com/" }
 - name: "Dan Roth"
   group: "talk"
   publish: true
   org: "University of Pennsylvania"
-  bio: "Machine learning, knowledge representation, and reasoning, including how retrieved information supports grounded decisions and verification."
+  bio: "Machine learning and reasoning with knowledge and retrieved evidence."
   photo: "/assets/people/dan_roth.jpg"
   links: { home: "https://www.cis.upenn.edu/~danroth/", scholar: "https://scholar.google.com/citations?user=E-bpPWgAAAAJ", linkedin: "https://www.linkedin.com/in/dan-roth-8667361/" }
 - name: "Sujith Ravi"
   group: "panel"
   publish: true
   org: "Oracle"
-  bio: "Group Vice President, AI Foundations. Brings experience with deployed multimodal models, retrieval, and agents."
+  bio: "Group Vice President, AI Foundations. Works on deployed multimodal models, retrieval, and agents."
   photo: "/assets/people/sujith-ravi.webp"
   links: { home: "https://blogs.oracle.com/authors/sujithravi/", scholar: "https://scholar.google.com/citations?user=sM-dHicAAAAJ", linkedin: "https://www.linkedin.com/in/sujithravi/" }
 - name: "Haon Park"
   group: "panel"
   publish: true
   org: "AIM Intelligence"
-  bio: "Co-founder and CTO. Brings an industry perspective on AI red-teaming, guardrails, and agent security."
+  bio: "Co-founder and CTO. Works on AI red-teaming, guardrails, and agent security."
   photo: "/assets/people/haon-park.webp"
   links: { home: "https://www.aim-intelligence.com/" }
 - name: "Dieter Fox"
   group: "panel"
   publish: true
   org: "University of Washington / Ai2"
-  bio: "Probabilistic perception, state estimation, and robotics foundation models, including how robots reason and act under uncertain observations."
+  bio: "Robot perception, state estimation, and reasoning under uncertainty."
   photo: "/assets/people/dieter-fox.webp"
   links: { home: "https://www.cs.washington.edu/people/faculty/dieter-fox/" }
 - name: "Christopher Clark"
   group: "panel"
   publish: true
   org: "Ai2"
-  bio: "Senior Research Scientist leading Ai2's open-ecosystem multimodal team, which works on open vision-language models and visual grounding."
+  bio: "Senior Research Scientist leading Ai2’s open multimodal team, working on vision-language models and visual grounding."
   photo: "/assets/people/christopher-clark.webp"
   links: { home: "https://chrisc36.github.io/" }

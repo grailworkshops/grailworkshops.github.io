@@ -1,16 +1,25 @@
 <div class="people">
   {% for p in include.people %}
-    <article class="person">
+    {% assign person_id = p.name | slugify %}
+    {% assign profile_url = include.directory | default: page.url | append: '#' | append: person_id %}
+    <article class="person"{% unless include.compact %} id="{{ person_id }}"{% endunless %}>
       {% if p.photo and p.photo != "" %}
+        {% if include.compact %}<a href="{{ profile_url | relative_url }}" aria-label="About {{ p.name }}">{% endif %}
         <img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" width="120" height="120" loading="lazy" />
+        {% if include.compact %}</a>{% endif %}
       {% else %}
         {% assign parts = p.name | split: " " %}
         <div class="initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</div>
       {% endif %}
       <div>
-        <h3>{% if p.links.home and p.links.home != "" %}<a href="{{ p.links.home }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+        <h3>{% if include.compact %}<a href="{{ profile_url | relative_url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
         <p class="org">{{ p.org }}</p>
-        {% unless include.compact %}<p>{{ p.bio }}</p>{% include 2027/profile-links.html links=p.links name=p.name %}{% endunless %}
+        {% unless include.compact %}
+          {% if include.expandable %}
+            <details class="person-bio"><summary>About {{ p.name | split: ' ' | first }}</summary><p>{{ p.bio }}</p></details>
+          {% else %}<p>{{ p.bio }}</p>{% endif %}
+          {% include 2027/profile-links.html links=p.links name=p.name %}
+        {% endunless %}
       </div>
     </article>
   {% endfor %}
