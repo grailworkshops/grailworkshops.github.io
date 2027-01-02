@@ -239,6 +239,12 @@ h3 {
   background: currentColor;
 }
 
+.search-archive summary {
+  padding: 12px 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+
 /* ===== Hero ===== */
 
 .hero {
@@ -857,6 +863,7 @@ h3 {
 
   .nav-toggle {
     display: grid;
+    order: 1;
   }
 
   .nav-links {

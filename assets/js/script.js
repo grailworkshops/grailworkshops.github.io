@@ -2,20 +2,35 @@ const navToggle = document.querySelector('.nav-toggle');
 const navLinks = document.querySelector('.nav-links');
 
 if (navToggle && navLinks) {
+  const closeNavigation = () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  };
   navToggle.addEventListener('click', () => {
     const isOpen = navLinks.classList.toggle('open');
     navToggle.setAttribute('aria-expanded', String(isOpen));
   });
-
   navLinks.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
-      navLinks.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-    });
+    link.addEventListener('click', closeNavigation);
   });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && navLinks.classList.contains('open')) {
+      closeNavigation();
+      navToggle.focus();
+    }
+  });
+  const closeOutside = (event) => {
+    if (navLinks.classList.contains('open') &&
+        !navLinks.contains(event.target) && !navToggle.contains(event.target)) {
+      closeNavigation();
+    }
+  };
+  document.addEventListener('click', closeOutside);
+  document.addEventListener('focusin', closeOutside);
 }
 
 const searchOverlay = document.querySelector('[data-search-overlay]');
+const searchDialog = searchOverlay?.querySelector('[role="dialog"]');
 const searchInput = document.querySelector('#site-search-input');
 const searchResults = document.querySelector('#site-search-results');
 const searchOpenButtons = document.querySelectorAll('[data-search-open]');
@@ -53,6 +68,8 @@ const loadSearchIndex = async () => {
             const rawText = typeof item.content === 'string' ? item.content : '';
             return {
               href: url,
+              edition: item.edition,
+              direct: item.direct === true,
               title,
               rawText,
               text: normalize(rawText),
@@ -113,14 +130,16 @@ const renderSearchResults = (query) => {
 
   if (!searchIndex) {
     searchResults.innerHTML = '<div class="search-empty">Loading search index...</div>';
-    loadSearchIndex().then(() => renderSearchResults(query));
+    loadSearchIndex().then(() => renderSearchResults(searchInput.value));
     return;
   }
 
+  const currentEdition = document.body.dataset.edition === '2027';
   const tokens = q.split(' ').filter(Boolean);
   const scored = [];
 
   (searchIndex || []).forEach((item) => {
+    if (item.direct && !currentEdition) return;
     const haystack = `${normalize(item.title)} ${item.text}`;
     const matchesAll = tokens.every((t) => haystack.includes(t));
     if (!matchesAll) {
@@ -140,12 +159,14 @@ const renderSearchResults = (query) => {
     scored.push({
       ...item,
       score,
-      snippet: makeSnippet(item.rawText, tokens),
+      snippet: item.direct ? item.rawText : makeSnippet(item.rawText, tokens),
     });
   });
 
   scored.sort((a, b) => b.score - a.score);
-  const top = scored.slice(0, 10);
+  const current = scored.filter((item) => item.edition !== 2026);
+  const archived = scored.filter((item) => item.edition === 2026);
+  const top = currentEdition ? current.slice(0, 10).concat(archived.slice(0, 10)) : scored.slice(0, 10);
   searchResults.innerHTML = '';
 
   if (!top.length) {
@@ -154,6 +175,7 @@ const renderSearchResults = (query) => {
     return;
   }
 
+  let archiveGroup = null;
   top.forEach((item) => {
     const wrapper = document.createElement('div');
     wrapper.className = 'search-result';
@@ -161,27 +183,31 @@ const renderSearchResults = (query) => {
     const link = document.createElement('a');
     link.href = item.href;
     link.textContent = item.title;
-    link.addEventListener('click', () => {
-      closeSearch();
-      if (navLinks) {
-        navLinks.classList.remove('open');
-      }
-      if (navToggle) {
-        navToggle.setAttribute('aria-expanded', 'false');
-      }
-    });
+    link.addEventListener('click', closeSearch);
 
     const snippet = document.createElement('p');
     snippet.textContent = item.snippet;
 
     wrapper.appendChild(link);
     wrapper.appendChild(snippet);
-    searchResults.appendChild(wrapper);
+    if (currentEdition && item.edition === 2026) {
+      if (!archiveGroup) {
+        archiveGroup = document.createElement('details');
+        archiveGroup.className = 'search-archive';
+        const summary = document.createElement('summary');
+        summary.textContent = '2026 archive';
+        archiveGroup.appendChild(summary);
+        searchResults.appendChild(archiveGroup);
+      }
+      archiveGroup.appendChild(wrapper);
+    } else {
+      searchResults.appendChild(wrapper);
+    }
   });
 };
 
 const openSearch = () => {
-  if (!searchOverlay || !searchInput || !searchResults) {
+  if (!searchDialog || !searchInput || !searchResults) {
     return;
   }
   lastFocus = document.activeElement;
@@ -189,11 +215,11 @@ const openSearch = () => {
   document.body.classList.add('no-scroll');
   searchInput.value = '';
   searchResults.innerHTML = '<div class="search-empty">Loading search index...</div>';
-  loadSearchIndex().then(() => renderSearchResults(''));
+  loadSearchIndex().then(() => renderSearchResults(searchInput.value));
   setTimeout(() => searchInput.focus(), 0);
 };
 
-if (searchOverlay && searchInput && searchResults) {
+if (searchDialog && searchInput && searchResults) {
   searchOpenButtons.forEach((btn) => btn.addEventListener('click', openSearch));
   searchCloseButtons.forEach((btn) => btn.addEventListener('click', closeSearch));
   searchInput.addEventListener('input', (e) => renderSearchResults(e.target.value));
@@ -202,6 +228,20 @@ if (searchOverlay && searchInput && searchResults) {
     const tagName = (e.target && e.target.tagName) || '';
     const isTypingTarget = ['INPUT', 'TEXTAREA'].includes(tagName);
 
+    if (e.key === 'Tab' && !searchOverlay.hidden) {
+      const controls = Array.from(searchDialog.querySelectorAll('button, input, summary, a[href]'))
+        .filter((control) => control.getClientRects().length);
+      const first = controls[0];
+      const last = controls[controls.length - 1];
+      if (e.shiftKey && e.target === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && e.target === last) {
+        e.preventDefault();
+        first.focus();
+      }
+      return;
+    }
     if (e.key === 'Escape' && !searchOverlay.hidden) {
       e.preventDefault();
       closeSearch();

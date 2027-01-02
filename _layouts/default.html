@@ -12,7 +12,7 @@
     {% if page.url == "/" %}<link rel="preload" as="image" href="{{ '/assets/2027/seattle-hero.webp' | relative_url }}" media="(min-width: 761px)" />{% endif %}
     <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}" />
   </head>
-  <body data-search-index-url="{{ '/search.json' | relative_url }}">
+  <body data-edition="{{ site.data.site.year }}" data-search-index-url="{{ '/search.json' | relative_url }}">
     <a class="skip" href="#main">Skip to content</a>
     {% include 2027/header.html %}
     <main id="main">
