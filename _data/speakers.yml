@@ -1,6 +1,7 @@
 # Only publish: true entries appear. Set publish: false to hide someone.
 # group: "talk" (invited speaker) or "panel" (industry panelist)
 - name: "Kristen Grauman"
+  role: "Professor"
   group: "talk"
   publish: true
   org: "University of Texas at Austin"
@@ -8,6 +9,7 @@
   photo: "/assets/people/kristen.jpg"
   links: { home: "https://www.cs.utexas.edu/~grauman/", scholar: "https://scholar.google.com/citations?user=Jp6Mz1sAAAAJ" }
 - name: "Deva Ramanan"
+  role: "Professor"
   group: "talk"
   publish: true
   org: "Carnegie Mellon University"
@@ -15,6 +17,7 @@
   photo: "/assets/people/deva-ramanan.webp"
   links: { home: "https://www.cs.cmu.edu/~deva/" }
 - name: "Cordelia Schmid"
+  role: "Research Director"
   group: "talk"
   publish: true
   org: "Inria / Google Research"
@@ -22,6 +25,7 @@
   photo: "/assets/people/cordelia-schmid.webp"
   links: { home: "https://cordeliaschmid.github.io/" }
 - name: "Gedas Bertasius"
+  role: "Assistant Professor"
   group: "talk"
   publish: true
   org: "UNC Chapel Hill"
@@ -29,37 +33,42 @@
   photo: "/assets/people/gedas-bertasius.webp"
   links: { home: "https://www.gedasbertasius.com/" }
 - name: "Dan Roth"
+  role: "Chief AI Scientist / Distinguished Professor"
   group: "talk"
   publish: true
-  org: "University of Pennsylvania"
+  org: "Oracle AI / University of Pennsylvania"
   bio: "Machine learning and reasoning with knowledge and retrieved evidence."
   photo: "/assets/people/dan_roth.jpg"
   links: { home: "https://www.cis.upenn.edu/~danroth/", scholar: "https://scholar.google.com/citations?user=E-bpPWgAAAAJ", linkedin: "https://www.linkedin.com/in/dan-roth-8667361/" }
 - name: "Sujith Ravi"
+  role: "Group Vice President, AI Foundations"
   group: "panel"
   publish: true
-  org: "Oracle"
-  bio: "Group Vice President, AI Foundations. Works on deployed multimodal models, retrieval, and agents."
+  org: "Oracle AI"
+  bio: "Deploying multimodal models, retrieval systems and AI agents."
   photo: "/assets/people/sujith-ravi.webp"
   links: { home: "https://blogs.oracle.com/authors/sujithravi/", scholar: "https://scholar.google.com/citations?user=sM-dHicAAAAJ", linkedin: "https://www.linkedin.com/in/sujithravi/" }
 - name: "Haon Park"
+  role: "Co-founder and CTO"
   group: "panel"
   publish: true
   org: "AIM Intelligence"
-  bio: "Co-founder and CTO. Works on AI red-teaming, guardrails, and agent security."
+  bio: "AI red-teaming, guardrails and agent security."
   photo: "/assets/people/haon-park.webp"
   links: { home: "https://www.aim-intelligence.com/" }
 - name: "Dieter Fox"
+  role: "Professor"
   group: "panel"
   publish: true
   org: "University of Washington / Ai2"
-  bio: "Robot perception, state estimation, and reasoning under uncertainty."
+  bio: "Leads the UW Robotics and State Estimation Lab and works on robotics foundation models at Ai2."
   photo: "/assets/people/dieter-fox.webp"
   links: { home: "https://www.cs.washington.edu/people/faculty/dieter-fox/" }
 - name: "Christopher Clark"
+  role: "Senior Research Scientist"
   group: "panel"
   publish: true
   org: "Ai2"
-  bio: "Senior Research Scientist leading Ai2’s open multimodal team, working on vision-language models and visual grounding."
+  bio: "Leads Ai2’s open multimodal team, which studies vision-language models and visual grounding."
   photo: "/assets/people/christopher-clark.webp"
   links: { home: "https://chrisc36.github.io/" }

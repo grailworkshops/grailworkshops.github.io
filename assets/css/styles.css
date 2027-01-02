@@ -417,15 +417,6 @@ h3 {
   font-weight: 600;
 }
 
-.story {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 8%;
-  padding-block: 56px;
-  border-bottom: 1px solid var(--line);
-}
-
 .highlights {
   margin-top: 52px;
 }
@@ -635,6 +626,12 @@ h3 {
   line-height: 1.55;
 }
 
+.person .role {
+  margin-top: 4px;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
 .person .org {
   margin-top: 2px;
   color: var(--teal);
@@ -729,6 +726,7 @@ h3 {
   aspect-ratio: 1;
 }
 
+.compact .role,
 .compact .org {
   font-size: 0.95rem;
   line-height: 1.4;
@@ -990,10 +988,6 @@ h3 {
     padding: 6px 8px;
   }
 
-  .story {
-    gap: 28px;
-  }
-
   .overview {
     grid-template-columns: 1fr;
     gap: 44px;
@@ -1016,11 +1010,6 @@ h3 {
     background:
       linear-gradient(180deg, rgba(7, 26, 52, 0.95) 0%, rgba(7, 26, 52, 0.76) 55%, rgba(7, 26, 52, 0.16) 100%),
       url("../2027/seattle-hero-small.webp") 54% 100% / cover var(--navy);
-  }
-
-  .story {
-    grid-template-columns: minmax(0, 1fr);
-    padding-block: 36px;
   }
 
   .deadline .wrap {

@@ -13,6 +13,7 @@
       {% endif %}
       <div>
         <h3>{% if include.compact %}<a href="{{ profile_url | relative_url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+        {% if p.role %}<p class="role">{{ p.role }}</p>{% endif %}
         <p class="org">{{ p.org }}</p>
         {% unless include.compact %}
           {% if include.expandable %}

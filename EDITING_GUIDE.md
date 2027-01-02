@@ -10,8 +10,7 @@ The files below are for the current edition (2027). The 2026 archive keeps its o
 - Research themes and questions on Home, full topic lists on the Call for Papers — `_data/topics.yml`
 - Important dates — `_data/dates.yml`. Keep the paper submission date and its AoE `deadline` timestamp in sync. The first entry with a timestamp supplies the homepage, CFP and search shortcut.
 - Challenge — `challenge.html` and the short notice in `index.html`. The proposed dates in `_data/challenge_dates.yml` are unpublished.
-- Homepage animation — `_includes/2027/gate.html` and `assets/css/flight.css`. The static frame shows the new gate for visitors who prefer reduced motion.
-- Speakers (and their links/photos): `_data/speakers.yml`
+- Speakers and panelists — `_data/speakers.yml`. Use `role` for the professional title and `org` for the affiliation. Both appear on Home, Speakers and Program.
 - Program schedule: `_data/program.yml`
 - Submission (CFP) details: `cfp.html`
 - Organizers (and their links/photos): `_data/organizers.yml`

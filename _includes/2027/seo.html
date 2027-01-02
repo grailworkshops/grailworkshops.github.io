@@ -50,7 +50,7 @@
       },
       "superEvent": { "@type": "Event", "name": "CVPR 2027", "url": {{ s.conference_url | jsonify }}, "startDate": "2027-06-20", "endDate": "2027-06-24", "location": { "@type": "Place", "name": "Seattle, WA", "address": "Seattle, WA, US" } },
       "organizer": { "@type": "Organization", "name": "GRAIL-V Organizers", "url": {{ "/organizers/" | absolute_url | jsonify }} },
-      "performer": [{% for p in talks %}{ "@type": "Person", "name": {{ p.name | jsonify }}, "affiliation": {{ p.org | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor %}]
+      "performer": [{% for p in talks %}{ "@type": "Person", "name": {{ p.name | jsonify }}, {% if p.role %}"jobTitle": {{ p.role | jsonify }}, {% endif %}"affiliation": {{ p.org | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor %}]
     }
   ]
 }

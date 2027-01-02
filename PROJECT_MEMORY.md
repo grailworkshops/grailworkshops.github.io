@@ -16,7 +16,7 @@ Jekyll + GitHub Pages site for the GRAIL workshop series, currently `GRAIL-V @ C
 
 ## 2027 site review
 
-- The homepage uses a silent CSS loop about a changed airport gate. Short research questions link to the full CFP. The paper deadline appears on both pages and links directly from search.
+- The invited speakers follow the paper deadline on Home. Keep professional titles and affiliations in `_data/speakers.yml` for Home, Speakers and Program. Use Oracle AI for Sujith Ravi and Oracle AI / University of Pennsylvania for Dan Roth.
 - Challenge details and dates are pending. Show “To be announced soon” until the organizers confirm them. Update requests open a draft email to the organizing team.
 - The tentative program groups five talks into two sessions. Assign speakers and add talk titles only once the order is known. Portraits link to profiles, and organizer bios expand on demand.
 
